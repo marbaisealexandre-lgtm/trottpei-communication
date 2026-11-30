@@ -14,7 +14,7 @@ Règles : uniquement de vraies photos et vidéos, le duo jaune #E3EF26 et vert p
 | [11] Tirage | Story filmée | Alex face caméra | « Le gagnant est… » |
 | [14] Noël | Photo | La photo de groupe la plus joyeuse de l'année | « Joyeux Noël 🎄 » |
 
-Les reels peuvent être montés dans le style des stories (dépôt `trottpei-videos`), avec Grégory en voix off si tu veux.
+Les reels peuvent être montés dans le style des stories (skill `story-trottpei`), avec Grégory en voix off si tu veux.
 
 ## Le bon cadeau
 Il doit être assez beau pour qu'on soit fier de l'offrir.

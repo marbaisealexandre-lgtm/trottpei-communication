@@ -39,7 +39,7 @@ balade · découvrir / (re)découvrir · autrement · panorama · lever de solei
 Favoris : 🌋 🛴 🌅 🌿 💚 🏝️ 🙌
 
 ## Voix off des vidéos
-La voix de Grégory (ElevenLabs) : très naturelle et humaine, énergique et chaleureuse, **jamais d'intonations de téléachat**. Script de 35 à 45 mots : accroche, ce qui a rendu la sortie spéciale, l'activité, les remerciements, « c'était vraiment top ! ». Le détail est dans le dépôt `trottpei-videos`.
+La voix de Grégory (ElevenLabs) : très naturelle et humaine, énergique et chaleureuse, **jamais d'intonations de téléachat**. Script de 35 à 45 mots : accroche, ce qui a rendu la sortie spéciale, l'activité, les remerciements, « c'était vraiment top ! ». Le détail est dans la skill `story-trottpei`.
 
 ## Réponses aux avis Google
 Tutoiement, prénom du client, un détail précis de sa sortie, merci sincère, invitation à revenir. 3 à 4 phrases, jamais de copier-coller.

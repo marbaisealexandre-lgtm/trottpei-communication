@@ -24,4 +24,4 @@ Les horaires sont ceux de La Réunion. Les textes sont dans `posts.md` (n° entr
 | **Jeu 24/12, 8 h** | Instagram + Facebook | Story + post | **[13] Dernier jour pour les bons à -10 %** | À valider |
 | **Ven 25/12, 10 h** | Instagram + Facebook + LinkedIn | Post | **[14] Joyeux Noël** | À valider |
 
-**En plus, tous les jours** : la story de chaque sortie (dépôt `trottpei-videos`) et une réponse à chaque commentaire et chaque message dans l'heure si possible. C'est ce qui fait vendre les bons.
+**En plus, tous les jours** : la story de chaque sortie (skill `story-trottpei`) et une réponse à chaque commentaire et chaque message dans l'heure si possible. C'est ce qui fait vendre les bons.

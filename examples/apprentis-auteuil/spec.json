@@ -1,0 +1,39 @@
+{
+  "out": "story-apprentis-auteuil.mp4",
+  "clips": [
+    {"src": "px/12.mp4", "from": 0.0, "to": 2.2, "speed": 1.0},
+    {"src": "px/02.mp4", "from": 0.0, "to": 1.56, "speed": 1.2},
+    {"src": "px/13.mp4", "from": 3.0, "to": 6.12, "speed": 1.3},
+    {"src": "px/15.mp4", "from": 2.2, "to": 3.96, "speed": 1.6},
+    {"src": "px/06.mp4", "from": 7.3, "to": 8.35, "speed": 1.5},
+    {"src": "px/14.mp4", "from": 1.8, "to": 2.92, "speed": 1.4},
+    {"photo": "raw/04.jpg", "dur": 1.0, "x": 0.55, "zoom": 0.0015},
+    {"photo": "raw/09.jpg", "dur": 1.7, "x": 0.5, "zoom": 0.0008},
+    {"src": "px/03.mp4", "from": 44.6, "to": 46.0, "speed": 1.0}
+  ],
+  "items": [
+    {"type": "tag",  "text": "AUJOURD'HUI", "at": 0.3, "until": 2.2, "y": 430},
+    {"type": "text", "text": "on a accueilli…", "at": 0.8, "until": 2.2, "y": 520},
+    {"type": "text", "text": "les Apprentis", "at": 2.2, "until": 3.5, "y": 400},
+    {"type": "text", "text": "d'Auteuil", "at": 2.3, "until": 3.5, "y": 525, "color": "lime"},
+    {"type": "heart", "at": 2.5, "until": 3.5, "y": 588, "after": "d'Auteuil"},
+    {"type": "text", "text": "moins nombreux", "at": 3.55, "until": 5.9, "y": 400, "size": "mid"},
+    {"type": "text", "text": "que prévu…", "at": 3.7, "until": 5.9, "y": 495, "size": "mid"},
+    {"type": "tag",  "text": "QUELLE ÉNERGIE !", "at": 5.0, "until": 5.9, "y": 680, "style": "orange", "rot": -4, "pad": [44, 26]},
+    {"type": "tag",  "text": "TROTTINETTE", "at": 5.95, "until": 7.0, "y": 430},
+    {"type": "text", "text": "tout-terrain", "at": 6.3, "until": 7.0, "y": 520},
+    {"type": "text", "text": "grand air", "at": 7.0, "until": 7.7, "y": 440, "size": "huge", "rise": 40},
+    {"type": "text", "text": "champs", "at": 7.7, "until": 8.5, "y": 400, "rise": 40},
+    {"type": "text", "text": "de canne", "at": 7.95, "until": 8.5, "y": 520, "color": "lime", "rise": 40},
+    {"type": "text", "text": "& bord de mer", "at": 8.5, "until": 9.5, "y": 460, "rise": 40},
+    {"type": "tag",  "text": "MERCI À VOUS", "at": 9.58, "until": 11.2, "y": 430},
+    {"type": "text", "text": "pour ce moment", "at": 10.0, "until": 11.2, "y": 520},
+    {"type": "heart", "at": 10.4, "until": 11.2, "y": 690, "r": 50},
+    {"type": "text", "text": "c'était", "at": 11.25, "until": 99, "y": 380, "size": "mid"},
+    {"type": "text", "text": "vraiment", "at": 11.35, "until": 99, "y": 470, "size": "mid"},
+    {"type": "tag",  "text": "TOP !", "at": 11.4, "until": 99, "y": 650, "size": 130, "rot": -5, "pad": [50, 20]}
+  ],
+  "voice": "voice.mp3", "voice_offset": 0.3,
+  "music": "music.mp3",
+  "end_card": {"dur": 1.6}
+}

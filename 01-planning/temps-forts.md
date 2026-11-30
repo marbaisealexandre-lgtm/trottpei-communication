@@ -13,6 +13,6 @@
 | **Septembre-novembre** | Rentrée, séminaires d'entreprise, Grand Raid (octobre), Toussaint | Entreprises | Grosse période team building, LinkedIn |
 
 ## Rendez-vous réguliers
-- **Chaque sortie** : une story (dépôt `trottpei-videos`) et un remerciement.
+- **Chaque sortie** : une story (skill `story-trottpei`) et un remerciement.
 - **Chaque semaine** : un post Google Business et des réponses à tous les avis.
 - **Chaque mois** : planning du mois suivant (avant le 25) et bilan du mois écoulé (avant le 5).

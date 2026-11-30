@@ -52,7 +52,7 @@ Les fichiers d'origine (vert #7EB928) restent dans `logos/` pour l'historique : 
 
 **Proportions sur un visuel** : 60-70 % de photo, 20 % de vert profond ou de sable, 10 % de jaune, 5 % d'orange au maximum. Un visuel ne mélange jamais plus de 3 couleurs de la palette.
 
-> **Stories vidéo** : elles utilisent aujourd'hui le lime (#B5E61D) pour les étiquettes. Passer au jaune #E3EF26 est un changement de style à décider dans le dépôt `trottpei-videos`.
+> **Stories vidéo** : elles utilisent aujourd'hui le lime (#B5E61D) pour les étiquettes. Passer au jaune #E3EF26 est un changement de style à décider dans `story.py` et `souvenir.py`.
 
 ---
 

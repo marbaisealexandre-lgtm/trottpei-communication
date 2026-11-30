@@ -15,7 +15,7 @@ Réponds en français, court et simple, en le tutoyant. Il travaille souvent dep
 - Range chaque livrable dans le bon dossier (voir README) avec un nom daté : `AAAA-MM-sujet.md`.
 - Jamais de photos ou vidéos de clients, de mots de passe ou de clés API dans le dépôt.
 - « À partir de maintenant », « toujours », « jamais » : mets à jour `preferences.md` (dans ses mots) et la skill concernée, puis commit avec un message clair en français et push.
-- Les stories vidéo se font dans le dépôt `trottpei-videos` (skill `story-trottpei`).
+- Vidéos : skill `story-trottpei` pour la story de 10-20 s d'une balade, skill `souvenir-trottpei` pour le film souvenir de 3-4 min envoyé aux clients (9:16 + 16:9). Donne toujours un lien PlugKit pour ouvrir une vidéo sur son téléphone.
 
 ## Outils connus
-Site WordPress + Amelia (réservations) + Stripe ; Meta Business (Instagram, Facebook) ; LinkedIn (page + compte perso) ; TikTok ; Google Ads ; Google Business ; WhatsApp Business ; Google Photos (médias rangés par albums : Volcan, Entre-Deux, Saint-Pierre, flotte, groupes) ; Canva ; PlugKit (publication et pubs Meta).
+ElevenLabs (voix de Grégory, musique) pour les vidéos ; site WordPress + Amelia (réservations) + Stripe ; Meta Business (Instagram, Facebook) ; LinkedIn (page + compte perso) ; TikTok ; Google Ads ; Google Business ; WhatsApp Business ; Google Photos (médias rangés par albums : Volcan, Entre-Deux, Saint-Pierre, flotte, groupes) ; Canva ; PlugKit (publication et pubs Meta).

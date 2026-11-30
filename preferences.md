@@ -18,3 +18,13 @@ Ce fichier passe avant tout le reste. Une ligne par préférence, dans ses mots.
 - Insister sur le fait que tout peut être fait sur mesure pour les entreprises.
 - Ne pas parler d'Étang-Salé (ni du Maïdo et de Saint-Joseph) tant que ce n'est pas commercialisé.
 - Tous les bons cadeaux sont valables 12 mois.
+
+## Vidéos (stories et vidéos souvenirs)
+- Voix : Grégory (ElevenLabs), énergique et chaleureuse.
+- Musique punchy, libre de droits, générée avec ElevenLabs, baissée sous la voix.
+- Toujours finir sur la meilleure photo de groupe, un grand sourire, puis l'écran de fin avec le logo.
+- Toujours me demander à chaque publication si c'est en story ou en reel. Quand je dis « story », c'est une vraie story, pas un reel.
+- Un reel part toujours avec une miniature (couverture) qui va bien, choisie et montrée avant de publier.
+- Miniatures (couverture des réels et TikTok) : toujours une image de la vidéo où le gros titre est écrit (ex. « Artiste mystère »), jamais une image sans titre.
+- Voix off : ton naturel et complice, dynamique mais jamais le côté téléachat.
+- Les vidéos souvenirs montrent les visages des clients : jamais publiées sur les réseaux sans l'accord du client.
