@@ -77,18 +77,17 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 > Cette année, offre un vrai souvenir : une balade en trottinette électrique tout-terrain, au Volcan, à Saint-Pierre ou face au cirque de Cilaos.
 >
 > 🎄 Jusqu'au 24 décembre, nos bons cadeaux sont à -10 %
-> 📅 Valables 12 mois, la personne choisit sa date
+> 📅 Valables 12 mois dès le 26 décembre, la personne choisit sa date
 > 📸 Photos et vidéos de la sortie offertes
 >
-> Pour commander : écris-nous en message ou appelle le 0693 05 66 05. On t'envoie le bon tout de suite.
+> 🛒 Commande en 1 clic : lien en bio (ou écris-nous, ou appelle le 0693 05 66 05). Ton bon arrive par mail dans la journée.
 >
 > #TrottPei #LaReunion #974 #TrottinetteElectrique #IdeeCadeau974 #CadeauNoel #BonCadeau
 
 **Google Business**
-> Bons cadeaux à -10 % jusqu'au 24 décembre : Volcan, lever de soleil, Saint-Pierre avec la Saga du Rhum ou Entre-Deux. Valables 12 mois. Commande par téléphone ou message.
+> Bons cadeaux à -10 % jusqu'au 24 décembre : Volcan, lever de soleil, Saint-Pierre avec la Saga du Rhum ou Entre-Deux. Valables 12 mois, utilisables dès le 26 décembre. Commande en ligne en 1 clic.
 > Bouton : **Appeler**
 
-> ⚠️ Si on crée les liens de paiement Stripe, l'appel à l'action devient « Commande en 1 clic : lien en bio ».
 
 ---
 
@@ -142,7 +141,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 **Instagram / TikTok / Facebook**
 > Celui qui a déjà tout, celle qui ne veut rien : on a la solution 😏
 >
-> Un bon cadeau TROTT'PÉI, valable 12 mois, -10 % jusqu'au 24/12. Écris-nous, on s'occupe du reste.
+> Un bon cadeau TROTT'PÉI, valable 12 mois, -10 % jusqu'au 24/12. Lien en bio, on s'occupe du reste.
 >
 > #TrottPei #LaReunion #974 #IdeeCadeau974 #CadeauNoel
 
@@ -205,13 +204,13 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 **Instagram / Facebook / Google Business**
 > Cadeau de dernière minute ? On a ce qu'il faut 🎁
 >
-> Tu nous écris, tu règles, et tu reçois ton bon cadeau sur ton téléphone, prêt à offrir. Aucun stress, et un souvenir garanti.
+> Tu commandes en 1 clic (lien en bio), et ton bon cadeau arrive par mail dans la journée, prêt à imprimer ou à envoyer. Aucun stress, et un souvenir garanti.
 >
 > -10 % jusqu'au 24 décembre · Bon valable 12 mois
 >
 > #TrottPei #LaReunion #974 #IdeeCadeau974 #CadeauDeDerniereMinute
 
-> ⚠️ Promesse à tenir : envoyer le bon le jour même de l'achat.
+> ⚠️ Promesse à tenir : envoyer le bon le jour même de l'achat (`process-bon-cadeau.md`).
 
 ---
 
@@ -219,7 +218,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 
 **Story + post**
 > 🎄 Dernier jour pour les bons cadeaux à -10 % !
-> Commande avant ce soir minuit, tu reçois ton bon tout de suite. Écris-nous ou appelle le 0693 05 66 05.
+> Commande avant ce soir minuit, en 1 clic (lien en bio), et ton bon arrive avant le réveillon. Ou appelle le 0693 05 66 05.
 >
 > #TrottPei #LaReunion #974 #CadeauNoel
 

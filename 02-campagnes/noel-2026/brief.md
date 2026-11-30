@@ -25,12 +25,12 @@
 | Entre-Deux · Panoramas sur Cilaos | 100 € | **90 €** |
 
 - Prix par personne. Offre valable pour tout bon acheté jusqu'au **24 décembre 2026 inclus**.
-- Bon **valable 12 mois**, utilisable après Noël. **[À VALIDER : à partir de quelle date exactement ? Le 26 décembre ?]**
+- Bon **valable 12 mois**, utilisable **à partir du 26 décembre 2026**.
 - Non cumulable avec les tarifs de groupe ni avec une autre promotion.
-- **Comment l'acheter** : aujourd'hui par téléphone ou en message. **[À VALIDER : on crée un lien de paiement Stripe par bon ? Le client paie en 1 clic et reçoit son bon en PDF par mail ou WhatsApp.]**
+- **Comment l'acheter** : un lien de paiement Stripe par bon (lien en bio), ou par message ou téléphone. Le bon PDF part **dans la journée**, avec un code Amelia à usage unique. Le fonctionnement complet est dans `process-bon-cadeau.md`.
 
 ## Budget pub proposé (à valider)
-Environ **350 €** sur la période, soit ton budget mensuel habituel. Détail dans `pubs.md`.
+**320 €, validés par Alex le 30/11.** Détail dans `pubs.md`.
 
 ## Règles
 - Seulement de vraies photos et vidéos de sorties.

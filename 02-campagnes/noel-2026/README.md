@@ -11,3 +11,7 @@ Statut : **prête, en attente du go d'Alex.** Rien n'est publié ni payé.
 | `pubs.md` | Les pubs Meta, le test A/B et le budget |
 | `messages.md` | Les réponses en DM, le message au gagnant, l'envoi WhatsApp aux anciens clients |
 | `visuels.md` | Le brief de chaque visuel et celui du bon cadeau |
+| `process-bon-cadeau.md` | Stripe → code Amelia → PDF → envoi : comment ça marche derrière |
+| `registre-bons-cadeaux.csv` | Le registre des bons vendus |
+
+Les maquettes (bon cadeau, carrousel, couverture du jeu) sont dans le canevas Design : https://claude.ai/artifact/GLgr9Rnc311nEtaLYNCzg2

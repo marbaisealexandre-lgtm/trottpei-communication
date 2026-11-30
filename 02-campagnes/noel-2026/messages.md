@@ -8,10 +8,10 @@
 > ⛰️ Entre-Deux, face à Cilaos : 90 €
 > (prix par personne, bon valable 12 mois)
 >
-> Dis-moi laquelle, pour combien de personnes, et le prénom de la personne à qui tu l'offres. Je t'envoie le lien de paiement, et tu reçois le bon dans la foulée 😊
+> Dis-moi laquelle et je t'envoie le lien de paiement : tu choisis le nombre de personnes, tu mets le prénom de la personne à qui tu l'offres, et ton bon arrive par mail dans la journée 😊
 
 ## Message une fois le paiement reçu
-> C'est tout bon, merci [prénom] ! 🎄 Voici le bon cadeau pour [prénom du bénéficiaire]. Il est valable jusqu'au [date]. Pour réserver sa date, il suffit de nous écrire ou d'appeler le 0693 05 66 05. Joyeux Noël !
+> C'est tout bon, merci [prénom] ! 🎄 Voici le bon cadeau pour [prénom du bénéficiaire]. Il est valable du 26/12/2026 au [date]. Pour réserver, il suffit d'aller sur trott-pei.com et de saisir le code inscrit sur le bon, ou d'appeler le 0693 05 66 05. Joyeux Noël !
 
 ## Message au gagnant du jeu (DM depuis @trott_pei)
 > 🎉 Bravo [prénom] ! Tu as gagné 2 places pour le lever de soleil au Volcan avec TROTT'PÉI !

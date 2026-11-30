@@ -19,7 +19,7 @@
 **Aujourd'hui** : 115 kg. **Ce que tu m'as dit** : 110 kg, et 95 kg conseillés pour l'Entre-Deux.
 **Proposition** :
 > Poids maximum : 110 kg. Pour le parcours de l'Entre-Deux, plus exigeant, il est recommandé de ne pas dépasser 95 kg.
-**→ Quel chiffre est le bon ?**
+**→ Confirmé par Alex le 30/11 : 110 kg.**
 
 ### 3. Article 6 · Acompte
 Les CGV parlent d'un acompte sans en donner le montant. **Proposition d'ajout** :

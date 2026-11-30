@@ -24,7 +24,7 @@ Saint-Pierre (confirmé par Alex le 30/11/2026) : **57 € la balade seule, 65 �
 
 ## Conditions
 - **À partir de 14 ans**, sans permis de conduire. Pas de tarif enfant.
-- **Poids maximum** : 110 kg ; 95 kg au maximum conseillé pour l'Entre-Deux.
+- **Poids maximum** : 110 kg (confirmé ; les CGV disent encore 115 kg, à corriger) ; 95 kg au maximum conseillé pour l'Entre-Deux.
 - Il faut être assez à l'aise pour maîtriser sa trottinette. Aucun niveau sportif requis pour les parcours accessibles ; le briefing s'adapte au groupe.
 - **Chaussures fermées obligatoires.**
 
@@ -59,7 +59,7 @@ Saint-Pierre (confirmé par Alex le 30/11/2026) : **57 € la balade seule, 65 �
 ## Bons cadeaux
 - **Deux types** : un bon d'une valeur libre (le bénéficiaire choisit son expérience) et un bon pour une balade précise (Saint-Pierre, Volcan, lever de soleil, Entre-Deux ou expérience premium), sans forcément afficher le prix.
 - **Validité : 12 mois pour tous les bons** (décision d'Alex, déjà écrite dans les CGV). Le bon Saint-Pierre comprend la visite et la dégustation à la Saga du Rhum.
-- **Aujourd'hui** : commande par téléphone. **Objectif** : achat en ligne par carte et réception d'un bon numérique, sans avoir à appeler.
+- **Achat** : liens de paiement Stripe (un par balade), puis bon PDF avec un code Amelia à usage unique, envoyé dans la journée. Fonctionnement : `02-campagnes/noel-2026/process-bon-cadeau.md`.
 - Le bon doit être assez beau pour qu'on soit fier de l'offrir.
 
 ## Ce qu'on ne fait plus
