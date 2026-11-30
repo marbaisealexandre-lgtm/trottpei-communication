@@ -12,19 +12,21 @@ Ouvre une session Claude Code avec ce dépôt et parle normalement, par exemple 
 - « Fais les annonces Google Ads pour "activité Réunion" »
 - « Écris un article de blog sur le lever de soleil au Volcan »
 - « Fais le bilan de novembre »
+- « Analyse ce que font mes concurrents sur Instagram »
 
 **Rien n'est publié ni dépensé sans ton accord explicite.**
 
 ## Structure
 | Dossier | Contenu |
 |---|---|
-| `00-marque/` | Charte graphique, ligne éditoriale, ton de voix, cibles, offres, logos. **La base de tout.** |
+| `00-marque/` | Charte graphique, ligne éditoriale, ton de voix, cibles, offres, entreprise, références clients, logos. **La base de tout.** |
 | `01-planning/` | Temps forts de l'année et calendriers mensuels de publication |
 | `02-campagnes/` | Un dossier par campagne : brief, messages, visuels, budget, résultats |
 | `03-meta/` | Instagram, Facebook : modèles de posts, pubs, tests A/B et leurs résultats |
 | `04-google-ads/` | Mots-clés, campagnes, annonces |
 | `05-seo-blog/` | Plan de mots-clés et articles prêts pour WordPress |
 | `06-reporting/` | Indicateurs suivis et bilans mensuels |
+| `07-veille/` | Fiches concurrents, analyses, idées à reprendre |
 | `.claude/skills/` | Les méthodes de Claude (une par métier) |
 | `preferences.md` | Tes préférences : elles passent avant tout le reste |
 
@@ -39,6 +41,7 @@ Ouvre une session Claude Code avec ce dépôt et parle normalement, par exemple 
 | `trottpei-google-ads` | Campagnes Search, mots-clés, annonces |
 | `trottpei-blog-seo` | Articles de blog optimisés pour Google, prêts pour WordPress |
 | `trottpei-reporting` | Bilan mensuel et recommandations |
+| `trottpei-veille` | Analyse des concurrents à La Réunion et en métropole, inspirations |
 
 Les stories vidéo restent dans le dépôt `trottpei-videos`.
 

@@ -1,82 +1,81 @@
 # Charte graphique TROTT'PÉI (v4)
 
-La base reste la **charte v3** réalisée par Yello (`charte-graphique-v3-originale.pdf`). La v4 y ajoute ce qui marche dans les stories : un orange pour l'émotion et une typo plus punchy pour les réseaux. Le reste est inchangé.
+La base reste la **charte v3** réalisée par Yello (`charte-graphique-v3-originale.pdf`). La v4, décidée par Alex en novembre 2026, change trois choses :
+1. Le **jaune #E3EF26** devient la couleur signature : c'est celui du camion floqué et des tee-shirts, celui que les gens voient en vrai.
+2. Le logo garde sa forme, mais il a désormais des **déclinaisons officielles** : jaune, blanc, vert profond et noir.
+3. Une **extension réseaux** reprend le style des stories : orange émotion et typo punchy.
 
-> Règle d'or : **print, site et devis** suivent la v3 à la lettre. **Réseaux sociaux, vidéos et pubs** peuvent utiliser l'extension « réseaux » décrite plus bas.
+L'identité voulue est **dynamique, sportive, moderne et premium, jamais chargée**.
 
 ---
 
 ## 1. Logo
 
-| Élément | Usage |
-|---|---|
-| **Logo principal** (TROTT' + péi manuscrit, île dans le O, guidon sur le T) | Partout où il y a la place : affiches, site, fin de vidéo, couvertures |
-| **Sigle** (île + guidon) | Photo de profil, favicon, filigrane, petits formats, coin de visuel |
+Le logo original ne change pas (TROTT' avec l'île dans le O, guidon sur le T, « péi » manuscrit). Seule sa couleur s'adapte au support.
 
-Fichiers dans `logos/` :
+| Déclinaison | Fichier (`logos/declinaisons/`) | Quand l'utiliser |
+|---|---|---|
+| **Jaune sur vert profond** (version signature) | `logo-jaune-fond-vert-profond.png` | Photo de profil, couvertures, fin de vidéo, goodies |
+| **Jaune** (transparent) | `logo-jaune-transparent.png` | Sur photo sombre ou sur fond vert profond |
+| **Blanc** | `logo-blanc-transparent.png`, `logo-blanc-fond-vert-profond.png` | Sur photo, en version sobre ou premium |
+| **Vert profond** | `logo-vert-profond-transparent.png`, `…-fond-jaune.png`, `…-fond-sable.png` | Sur fond clair, devis, documents |
+| **Noir** | `logo-noir-transparent.png` | Impression monochrome, gravure, tampon |
 
-| Fichier | Quand l'utiliser |
-|---|---|
-| `logo-vert-transparent.png` / `sigle-vert-transparent.png` | Sur fond clair ou photo floutée |
-| `logo-blanc-fond-vert.png` / `logo-blanc-fond-noir.png` | Formats carrés prêts à poster |
-| `logo-vert-fond-noir.png`, `logo-noir-fond-vert.png` | Variantes contrastées |
-| `logo-noir-transparent.png` / `sigle-noir-transparent.png` | Impression monochrome, gravure, textile |
+Le **sigle** (l'île + le guidon) existe dans les mêmes déclinaisons (`sigle-…`). On l'utilise pour la photo de profil, le favicon, un filigrane ou les petits formats.
 
-**Interdits (v3)** : déformer, changer les couleurs, ajouter ombre/contour/dégradé, réorganiser les éléments, poser sur un fond chargé sans flou derrière, trop petit, texte dans la zone de protection (= hauteur du T de TROTT tout autour).
+Les fichiers d'origine (vert #7EB928) restent dans `logos/` pour l'historique : on ne les utilise plus pour les nouveaux supports.
 
-> ⚠️ **À trancher** : les fichiers logo actuels (PNG et PDF) sont en vert **#7EB928**, alors que la charte v3 définit le lime officiel **#B4E214**. Soit on fait réexporter les logos en #B4E214 (le rendu de la charte), soit on garde #7EB928 pour le logo seul. En attendant, on utilise les fichiers tels quels.
+> Les déclinaisons sont des PNG haute définition (2363 px). Pour l'impression grand format (bâche, flocage), il faut demander à un graphiste les mêmes couleurs en vectoriel à partir du fichier `.ai`.
+
+**Interdits** : déformer le logo, changer ses proportions, ajouter une ombre, un contour ou un dégradé, réorganiser ses éléments, le poser sur un fond chargé sans flou derrière, l'utiliser trop petit, mettre du texte dans sa zone de protection (la hauteur du T de TROTT, tout autour).
 
 ---
 
 ## 2. Couleurs
 
-### Palette officielle (v3)
+| Rôle | Nom | Hex | RVB | CMJN | Usage |
+|---|---|---|---|---|---|
+| **Signature** | Jaune TROTT'PÉI | `#E3EF26` | 227·239·38 | 19·0·100·0 | Logo, accents, boutons, étiquettes, camion, tee-shirts |
+| **Premium** | Vert profond | `#003539` | 0·53·57 | 94·60·60·55 | Fonds, titres, fin de vidéo, documents entreprises |
+| **Secondaire** | Vert lime | `#B4E214` | 180·226·20 | 41·0·100·0 | Dégradés avec le jaune, mots-clés secondaires |
+| **Douceur** | Sable | `#EEE8D9` | 238·232·217 | 5·6·15·0 | Fonds clairs, respiration |
+| Nature | Vert kaki | `#5C6C51` | 92·108·81 | 65·40·74·24 | Textile, fonds nature (avec parcimonie) |
+| Texte | Noir | `#000000` | 0·0·0 | 75·68·67·90 | Texte courant |
 
-| Nom | Hex | RVB | CMJN | Rôle |
-|---|---|---|---|---|
-| **Lime électrique** | `#B4E214` | 180·226·20 | 41·0·100·0 | Couleur signature : accents, boutons, mots-clés |
-| **Jaune soleil** | `#E3EF26` | 227·239·38 | 19·0·100·0 | Dégradés, éclats lumineux |
-| **Vert kaki** | `#5C6C51` | 92·108·81 | 65·40·74·24 | Fonds nature, textile |
-| **Bleu-vert profond** | `#003539` | 0·53·57 | 94·60·60·55 | Fonds sombres, titres, fin de vidéo |
-| **Sable** | `#EEE8D9` | 238·232·217 | 5·6·15·0 | Fonds clairs, respiration |
-| **Noir** | `#000000` | 0·0·0 | 75·68·67·90 | Texte, logo monochrome |
+**Le duo de base** : jaune #E3EF26 sur vert profond #003539. C'est la combinaison la plus reconnaissable, la plus lisible et la plus premium.
 
-**Dégradés officiels** : Jaune soleil → Lime, Lime → Bleu-vert profond, Blanc → Kaki. Teintes possibles de 100 % à 20 % pour les fonds et les hiérarchies.
-
-### Extension « réseaux » (v4, issue des stories)
-
+### Extension réseaux (style des stories)
 | Nom | Hex | Règle |
 |---|---|---|
-| **Orange émotion** | `#FF6900` | **Un seul élément par visuel** : l'étiquette du moment fort (« Lever de soleil 🔥 »), une promo, une urgence (« Dernières places »). Jamais en fond, jamais pour le logo. |
+| **Orange émotion** | `#FF6900` | Un seul élément par visuel : le moment fort, une promo, « dernières places ». Jamais en fond, jamais pour le logo. |
 | **Vert cœur** | `#2BB673` | Uniquement pour les cœurs animés des stories. |
 
-Le lime des stories (`#B5E61D`) est identique à l'œil au lime officiel `#B4E214`. Pour les nouveaux visuels, on utilise `#B4E214`.
+**Proportions sur un visuel** : 60-70 % de photo, 20 % de vert profond ou de sable, 10 % de jaune, 5 % d'orange au maximum. Un visuel ne mélange jamais plus de 3 couleurs de la palette.
 
-**Proportions conseillées sur un visuel réseau** : 60 % photo, 25 % bleu-vert profond ou sable, 10 % lime, 5 % orange maximum.
+> **Stories vidéo** : elles utilisent aujourd'hui le lime (#B5E61D) pour les étiquettes. Passer au jaune #E3EF26 est un changement de style à décider dans le dépôt `trottpei-videos`.
 
 ---
 
 ## 3. Typographies
 
-| Police | Graisse | Usage |
-|---|---|---|
-| **Inter Tight** (police principale v3) | Bold titres · SemiBold intertitres · Medium secondaire · Regular texte | Site, devis, flyers, LinkedIn, textes longs |
-| **Shadows Into Light** (secondaire v3) | Regular | Avec parcimonie : un mot, un slogan, une signature (« péi », « La Réunion », « de pur plaisir ») |
-| **Inter Display Black / Black Italic** (extension réseaux v4) | Black | Gros mots percutants dans les stories, reels et pubs (« TOP ! », « 50 km »). Même famille qu'Inter, donc cohérent. Fichiers dans le dépôt `trottpei-videos/assets/fonts`. |
+| Police | Usage |
+|---|---|
+| **Inter Tight** (principale) | Bold pour les titres, SemiBold pour les intertitres, Regular pour le texte. Site, devis, flyers, LinkedIn. |
+| **Inter Display Black / Black Italic** (réseaux) | Les gros mots percutants dans les stories, reels et pubs (« TOP ! », « 6 h 02 »). Même famille qu'Inter. |
+| **Shadows Into Light** (manuscrite) | Avec parcimonie : un mot, une signature (« péi », « autrement »). Jamais pour une info pratique. |
 
-Jamais plus de 2 polices sur un même visuel.
+Jamais plus de 2 polices sur un visuel.
 
 ---
 
-## 4. Photographie
+## 4. Photographie : seulement du vrai
 
-- **Vraies photos de vrais clients avant tout.** Les visuels de la charte v3 sont des mises en scène ; sur les réseaux, ce sont tes photos de sorties qui convertissent (preuve sociale).
-- Lumière chaude, dorée (lever de soleil au Volcan, fin de journée), tons verts et terre.
-- Présence humaine forte : visages, sourires, groupes, interaction avec le paysage.
-- Cadrages dynamiques : trottinette en mouvement, POV, plongée sur les cirques.
-- Pour poser un texte ou le logo sur une photo chargée : léger flou (blur) ou dégradé bleu-vert profond en bas d'image.
-- À éviter : photos floues, prises de poche, ciel blanc cramé, personne de dos seule sans paysage.
-- Photos de clients : jamais dans le dépôt GitHub, elles restent dans Google Photos.
+- **Exclusivement nos vraies photos et vidéos de sorties.** Jamais d'image générée par IA, jamais de banque d'images. Les visuels mis en scène de la charte v3 ne servent pas en communication.
+- Lumière chaude et dorée (lever de soleil au Volcan, fin de journée), paysages forts, visages et sourires, groupes.
+- Cadrages dynamiques : trottinette en mouvement, POV, drone quand c'est possible.
+- Pour poser un texte ou le logo sur une photo : un léger flou, ou un dégradé vert profond en bas de l'image.
+- À éviter : photos floues ou prises de poche, ciel blanc cramé, cadrages sans personne ni paysage.
+- Les photos de clients ne vont jamais dans ce dépôt : elles restent dans Google Photos.
 
 ---
 
@@ -87,18 +86,17 @@ Jamais plus de 2 polices sur un même visuel.
 | Story / Reel / TikTok | 1080 × 1920 | Rien d'important dans les 250 px du haut ni les 340 px du bas |
 | Post Instagram / Facebook | 1080 × 1350 (4:5) | Marges de 60 px |
 | Carrousel | 1080 × 1350, 5 à 8 slides | Même mise en page sur toutes les slides |
-| Post LinkedIn | 1080 × 1350 ou 1200 × 627 | Texte lisible en miniature |
-| Pub Meta | 1080 × 1350 (fil) + 1080 × 1920 (stories/reels) | Texte < 20 % de l'image |
-| Image de blog (à la une) | 1200 × 630 | Logo en bas à droite |
+| LinkedIn | 1080 × 1350 ou 1200 × 627 | Texte lisible en miniature |
+| Pub Meta | 1080 × 1350 + 1080 × 1920 | Texte sur moins de 20 % de l'image |
+| Image de blog | 1200 × 630 | Logo en bas à droite |
+| Bon cadeau | A5 paysage + PDF numérique | Voir `02-campagnes/` |
 
 ---
 
-## 6. Slogans et signatures
+## 6. Slogans
 
-- **Explorez La Réunion autrement** (signature des vidéos)
-- **(re)découvrez La Réunion**
-- **50 km d'évasion · Zéro émission**
-- **… de pur plaisir**
-- **Partez à l'aventure** (flyer)
+- **Slogan principal** : **Explorez La Réunion autrement.** Il dit l'activité, la destination et la promesse.
+- **Signature des valeurs** : **Explorez. Respectez. Vibrez.**
+- Accroches possibles : « (Re)découvre La Réunion », « Partez à l'aventure ».
 
-Contact sur les visuels : **trott-pei.com** · **+262 693 05 66 05** · `#TrottPei`
+Contact à afficher : **trott-pei.com** · **0693 05 66 05** · **#TrottPei**

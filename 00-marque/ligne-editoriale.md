@@ -1,14 +1,21 @@
 # Ligne éditoriale TROTT'PÉI
 
 ## Qui on est, en une phrase
-Des balades guidées en trottinette électrique tout-terrain pour **découvrir les plus beaux paysages de La Réunion autrement** : accessibles, conviviales, sans effort sportif, avec un guide qui connaît son île.
+**TROTT'PÉI · Explorez La Réunion autrement.** Des expériences guidées en trottinette électrique tout-terrain pour découvrir les plus beaux paysages de l'île, avec le temps de profiter, de rigoler et de repartir avec des souvenirs.
+Signature des valeurs : *Explorez. Respectez. Vibrez.*
 
 ## Positionnement
-- **Découverte de paysages, pas sport.** On vend des panoramas, des moments partagés et des souvenirs, pas de la performance ni des sensations extrêmes.
-- **Accessible** : pas besoin d'être sportif, parcours adaptés au rythme de chacun.
-- **Local et authentique** : « péi », guide réunionnais, partenaires locaux (la Saga du Rhum).
+- **Un créateur d'expériences, pas un loueur de trottinettes.** On ne vend pas 2 heures de trottinette, on fait vivre un moment humain, convivial et mémorable. On ne regarde pas la montre.
+- **La découverte de paysages avant le sport.** On vend des panoramas, des moments partagés et des souvenirs. L'Entre-Deux est le seul parcours présenté comme sportif.
+- **Accessible** : dès 14 ans, sans permis, sans niveau sportif pour la plupart des parcours.
+- **Haut de gamme sans être guindé** : matériel premium, accompagnement soigné, photos et vidéos offertes, drone.
+- **Le sur-mesure pour les groupes** : c'est l'axe n°1. Le message à faire passer : « Tout peut être fait sur mesure. »
+- **Local** : « péi », partenaires réunionnais (la Saga du Rhum, le gîte du Volcan…).
 - **Électrique** : silencieux, zéro émission, respectueux des sites.
-- **Sur mesure pour les groupes** : la balade privatisée sert de base, on construit la journée autour.
+- **Pas de guerre des prix** : on se démarque par la qualité et la satisfaction client.
+
+## Visuels
+**Uniquement nos vraies photos et vidéos de sorties.** Jamais d'image IA ni de banque d'images. Les paysages sont exceptionnels et les moments sont vrais : c'est ça qu'on montre.
 
 ## Priorités d'audience
 1. **Entreprises** (team building, séminaires, CSE) : priorité n°1, une journée privatisée rapporte le plus.
@@ -18,10 +25,11 @@ Des balades guidées en trottinette électrique tout-terrain pour **découvrir l
 Détail de chaque cible dans `personas.md`.
 
 ## Nos preuves (à utiliser souvent)
-- **Environ 220 avis 5 étoiles** sur Google.
-- Les mots des clients : « exceptionnel », « inoubliable », très bon rapport qualité-prix.
-- Beaucoup de clients **reviennent**.
-- Partenariat avec **la Saga du Rhum** (départ possible depuis leur parking, visite de la distillerie en option).
+- **230 avis Google 5 étoiles** (le chiffre est à mettre à jour avant chaque campagne).
+- Les mots des clients : « exceptionnel », « inoubliable », très bon rapport qualité-prix. Beaucoup **reviennent**.
+- **Ils nous ont fait confiance** : PAPREC, Orange, Air Austral, Vinci, ÉDIFICE Ingénierie, Apprentis d'Auteuil, Destination Sud Réunion (détail dans `references.md`).
+- **Vu dans « Les Bons Plans » d'Antenne Réunion.**
+- Partenariat avec **la Saga du Rhum** (visite et dégustation incluses dans la balade de Saint-Pierre).
 
 > On ne cite un avis mot pour mot que s'il est réel et qu'on a le texte. On n'invente jamais de chiffre, de nom ou de témoignage.
 

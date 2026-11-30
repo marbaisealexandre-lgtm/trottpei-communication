@@ -5,9 +5,16 @@
 
 Un mélange fun et pro, adapté au réseau, mais toujours décontracté. On parle comme un guide réunionnais qui adore son île, pas comme une agence de voyage.
 
-## Tutoiement
-- **On tutoie** sur les réseaux sociaux, dans les pubs, sur WhatsApp et dans les réponses aux avis, y compris avec les patrons de PME (le tutoiement est naturel à La Réunion).
-- **Le vouvoiement reste la règle** sur le site, les devis et les documents imprimés tant qu'Alex ne décide pas de changer (le flyer actuel vouvoie).
+## Tutoiement partout
+- **On tutoie partout** : réseaux sociaux, pubs, WhatsApp, avis, **site internet**, blog, flyers. Alex tutoie naturellement ses clients, et la communication doit refléter ce qu'ils vivent avec lui.
+- Seules exceptions : les documents contractuels (CGV, devis, factures) et une réponse à quelqu'un qui vouvoie clairement dans un cadre formel (appel d'offres, grand compte).
+- Le flyer actuel vouvoie : on le passera au tutoiement à la prochaine impression.
+
+## Humain avant tout
+- Écrire comme Alex parle : phrases courtes, du concret, parfois une touche d'humour.
+- **Rien qui sente l'IA ou la pub générique** : pas d'« embarquez pour une aventure inoubliable au cœur de… », pas de listes de trois adjectifs, pas de « que vous soyez… ou… », pas de formules creuses.
+- Toujours un détail vrai : une heure, un lieu, un prénom (avec accord), une anecdote de sortie.
+- Pas de ton institutionnel.
 
 ## Selon le canal
 | Canal | Dosage | Exemple d'accroche |
@@ -16,7 +23,7 @@ Un mélange fun et pro, adapté au réseau, mais toujours décontracté. On parl
 | Facebook | 60 % fun · 40 % pro | « Ce matin au Volcan, on avait le meilleur bureau de l'île. » |
 | LinkedIn | 40 % fun · 60 % pro | « Ton prochain team building ne se passera pas en salle de réunion. » |
 | Pubs | Clair et direct | « La Réunion en trottinette électrique, guidé, sans effort. » |
-| Blog | Informatif et chaleureux | « Voici comment profiter du lever de soleil au Piton de la Fournaise sans marcher 3 heures. » |
+| Blog et site | Informatif et chaleureux, au tutoiement | « Voici comment profiter du lever de soleil au Piton de la Fournaise sans marcher 3 heures. » |
 
 ## Les mots qu'on aime
 balade · découvrir / (re)découvrir · autrement · panorama · lever de soleil · péi · ensemble · souvenir · sur mesure · tranquille · guide · électrique · silencieux

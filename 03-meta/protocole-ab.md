@@ -19,7 +19,7 @@ Cibles : `ENTREPRISES`, `EVG`, `LOCAUX`, `TOURISTES`, `RETARGETING`.
 ## Ordre conseillé des tests
 1. Visuel : vidéo d'une vraie sortie contre photo de groupe
 2. Accroche : bénéfice (« Le Volcan sans 3 h de marche ») contre émotion (« Le plus beau réveil de ta vie »)
-3. Preuve : « 220 avis 5★ » contre témoignage client
+3. Preuve : « 230 avis 5★ » contre témoignage client
 4. Appel à l'action : « Réserver » contre « En savoir plus »
 5. Audience : centres d'intérêt contre audience similaire aux clients
 
