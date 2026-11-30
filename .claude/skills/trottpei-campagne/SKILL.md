@@ -14,6 +14,6 @@ description: "Plan and produce a complete multi-channel TROTT'PÉI marketing cam
    - `pubs.md`: Meta ads with the `trottpei-meta-ads` skill (2-3 variants, one tested variable), Google Ads if relevant.
    - `messages.md`: WhatsApp Business / email / Google Business texts.
    - `visuels.md`: brief for each visual (format, photo album, text, colours) – or create them in Canva on request.
-5. **Contests (jeu concours)**: include clear rules (organiser, dates, how to enter, how the winner is drawn and announced, prize, not affiliated with Meta), as Meta requires. Never ask to tag friends in a way that breaks Meta rules (tagging friends in comments is allowed; sharing on personal timeline as a condition is not).
+5. **Contests (jeu concours)**: include clear rules (organiser, dates, how to enter, how the winner is drawn and announced, prize, not affiliated with Meta), as Meta requires. On Facebook, never require tagging friends or sharing to enter (forbidden by Meta). On Instagram, tagging the person you would bring is acceptable when it makes sense. Do not sponsor the contest post itself with ads (Meta restricts promoting contests): put the ad money on the offer.
 6. Summarise for Alexandre in a few lines: what will go out, when, how much it costs, what he must validate. Nothing goes live before his go.
 7. After the campaign: fill the results section with the `trottpei-reporting` skill.

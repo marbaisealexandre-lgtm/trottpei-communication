@@ -8,7 +8,7 @@
 | | **Le Volcan** · Immersion sur la Plaine des Sables | **Le Volcan** · Lever de soleil | **Entre-Deux** · Panoramas sur Cilaos | **Saint-Pierre** · Entre canne et océan |
 |---|---|---|---|---|
 | **L'idée** | Les paysages lunaires du Piton de la Fournaise. Le parcours emblématique, accessible à la plupart des participants. | L'expérience la plus immersive : départ de nuit et lever de soleil dans un décor exceptionnel (si la météo le permet). | Le parcours le plus sportif : dénivelé, pistes de montagne et panoramas sur le cirque de Cilaos. | Accessible et ludique : champs de canne, patrimoine industriel réunionnais, littoral. Visite et dégustation à la Saga du Rhum en option. |
-| **Prix** | 90 € / pers. | 105 € / pers. | 100 € / pers. | 57 € / pers. · 65 € avec visite et dégustation ⚠️ |
+| **Prix** | 90 € / pers. | 105 € / pers. | 100 € / pers. | 57 € / pers. · 65 € avec visite et dégustation |
 | **Prix dès 7 personnes** | 80 € | 95 € | 90 € | 58 € (avec visite) · 50 € (sans visite) |
 | **Durée** | Matinée complète | Matinée complète | Matinée complète | Environ 2 h |
 | **Départ habituel** | 7 h - 8 h | 4 h 20 - 5 h 30 | 8 h - 9 h | Selon la session |
@@ -16,7 +16,7 @@
 | **Niveau** | Accessible | Accessible | Sportif | Facile |
 | **Distance** | [À COMPLÉTER] | [À COMPLÉTER] | [À COMPLÉTER] | [À COMPLÉTER] |
 
-⚠️ D'après les sites qui listent l'offre (Manawa, Sous les étoiles 974) : **57 € la balade seule, 65 € avec la visite et la dégustation à la Saga du Rhum** (groupe : 50 € seule, 58 € avec visite). **À confirmer par Alex.**
+Saint-Pierre (confirmé par Alex le 30/11/2026) : **57 € la balade seule, 65 € avec la visite et la dégustation à la Saga du Rhum** (groupe : 50 € sans la visite, 58 € avec).
 
 **Toutes les balades comprennent** : la trottinette électrique tout-terrain, l'équipement de protection (casque, gants, genouillères, coudières), le briefing, l'encadrement, l'assistance, les photos et vidéos souvenirs. Prises de vue par drone quand les conditions et les autorisations le permettent. Au Volcan : café, thé ou croissants selon la formule.
 
@@ -58,7 +58,7 @@
 
 ## Bons cadeaux
 - **Deux types** : un bon d'une valeur libre (le bénéficiaire choisit son expérience) et un bon pour une balade précise (Saint-Pierre, Volcan, lever de soleil, Entre-Deux ou expérience premium), sans forcément afficher le prix.
-- **Validité** : 6 mois aujourd'hui sur le site ; Alex préfère 12 mois. **À trancher et à aligner sur le site et dans les CGV.**
+- **Validité : 12 mois pour tous les bons** (décision d'Alex, déjà écrite dans les CGV). Le bon Saint-Pierre comprend la visite et la dégustation à la Saga du Rhum.
 - **Aujourd'hui** : commande par téléphone. **Objectif** : achat en ligne par carte et réception d'un bon numérique, sans avoir à appeler.
 - Le bon doit être assez beau pour qu'on soit fier de l'offrir.
 

@@ -1,9 +1,13 @@
 # Campagne Noël 2026
 
-Statut : **à construire** (prochaine étape).
+Statut : **prête, en attente du go d'Alex.** Rien n'est publié ni payé.
 
-Deux volets décidés par Alex :
-1. **Jeu concours** pour faire gagner des places (objectif viralité).
-2. **Bons cadeaux** avec une petite remise supplémentaire.
-
-À préciser avant de lancer : nombre de places à gagner, mécanique (like + abonnement + tag d'amis ?), date du tirage, montant de la remise, durée de l'offre, lien d'achat des bons cadeaux.
+| Fichier | Contenu |
+|---|---|
+| `brief.md` | L'objectif, l'offre, les dates, le budget, les règles |
+| `reglement-jeu-concours.md` | Le règlement complet, à mettre en ligne avant le lancement |
+| `plan.md` | Le calendrier jour par jour, du 1er au 25 décembre |
+| `posts.md` | Tous les posts rédigés (Instagram, Facebook, TikTok, LinkedIn, Google Business) |
+| `pubs.md` | Les pubs Meta, le test A/B et le budget |
+| `messages.md` | Les réponses en DM, le message au gagnant, l'envoi WhatsApp aux anciens clients |
+| `visuels.md` | Le brief de chaque visuel et celui du bon cadeau |
