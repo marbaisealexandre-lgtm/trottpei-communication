@@ -4,7 +4,7 @@ Les horaires sont ceux de La Réunion. Les textes sont dans `posts.md` (n° entr
 
 | Date | Canal | Format | Contenu | Statut |
 |---|---|---|---|---|
-| **Lun 30/11** | Site | Page | Mettre en ligne le règlement du jeu ; corriger le bandeau des bons cadeaux (6 mois → 12 mois) | À faire |
+| **Lun 30/11** | Site | Page | Règlement en ligne sur https://www.trott-pei.com/jeu-noel/ ; bandeau des bons cadeaux passé à 12 mois | Fait |
 | **Lun 30/11** | Stripe + Amelia | — | Créer les 4 liens de paiement, tester un code Amelia sur un événement test (`process-bon-cadeau.md`), mettre le lien en bio | À faire |
 | **Lun 30/11** | Photos | — | Choisir les vraies photos et vidéos pour les maquettes (bon cadeau, carrousel, jeu) | À faire |
 | **Mar 1/12, 18 h** | Instagram + Facebook | Reel + post | **[1] Lancement du jeu concours** | À valider |
