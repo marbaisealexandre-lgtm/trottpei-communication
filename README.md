@@ -33,6 +33,7 @@ Ouvre une session Claude Code avec ce dépôt et parle normalement, par exemple 
 | `assets/` | Logo, blason, trottinette, contour de l'île et polices des vidéos |
 | `examples/` | Un exemple complet de story (Apprentis d'Auteuil, 25/11/2026) |
 | `preferences.md` | Tes préférences : elles passent avant tout le reste |
+| `WORKFLOW.md` | Le circuit de com : Claude prépare 1 semaine à 1 mois à l'avance, vérifie, tu valides dans le cockpit |
 
 ## Les skills
 | Skill | Ce qu'elle fait |

@@ -4,7 +4,7 @@ Dépôt d'Alexandre (Alex), fondateur de TROTT'PÉI : balades guidées en trotti
 Réponds en français, court et simple, en le tutoyant. Il travaille souvent depuis son téléphone.
 
 ## Avant tout travail
-1. Lis `preferences.md` : ça passe avant tout.
+1. Lis `preferences.md` et `WORKFLOW.md` : ça passe avant tout (Claude prépare, Alex valide dans le cockpit).
 2. Charge la skill `trottpei-marque` (elle te fait lire `00-marque/`).
 3. Prends la skill du métier demandé dans `.claude/skills/`.
 
