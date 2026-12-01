@@ -46,7 +46,7 @@ Ce fichier passe avant tout le reste, avec `preferences.md`.
 
 **Pubs**
 - [ ] Créée en pause. Budget en unités de la devise du compte (2000 = 20,00 €).
-- [ ] Le total du mois (toutes campagnes, y compris celles déjà actives) reste dans 350-400 € sauf accord d'Alex. Le dire chiffres à l'appui.
+- [ ] Le total du mois (toutes campagnes, y compris celles déjà actives) reste sous 600 € (tout compris) sauf accord d'Alex. Le dire chiffres à l'appui.
 - [ ] Pas de pub sponsorisant un jeu concours.
 - [ ] Un indicateur de décision fixé avant le lancement (ex. coût par bon vendu), et un lien par version pour un test A/B.
 
@@ -66,7 +66,7 @@ Permissions (`.claude/settings.json`) : les tâches peuvent tout faire dans Plug
    « Lis la file du cockpit. Pour chaque élément Validé : programme-le dans PlugKit à la date prévue (pubs : crée-les en pause seulement et dis-moi qu'elles attendent mon feu vert sur le budget), passe-le en Programmé et note l'identifiant PlugKit. Pour chaque élément À modifier : corrige-le selon ma demande, revérifie-le, et repasse-le en Proposé. Préviens-moi s'il y a du nouveau à valider. Ne fais rien si rien n'a changé. »
 
 3. **Suivi du soir (chaque jour à 20 h)**
-   « Passe en Publié les éléments Programmés qui sont sortis. Relève les résultats des publications des 7 derniers jours et des pubs actives (dépense, clics, coût par résultat). Si une pub dépense sans résultat ou si le budget du mois va dépasser 400 €, propose-moi dans la file une action (pause, baisse de budget, changement de visuel), sans rien modifier toi-même. »
+   « Passe en Publié les éléments Programmés qui sont sortis. Relève les résultats des publications des 7 derniers jours et des pubs actives (dépense, clics, coût par résultat). Si une pub dépense sans résultat ou si le budget du mois va dépasser 600 €, propose-moi dans la file une action (pause, baisse de budget, changement de visuel), sans rien modifier toi-même. »
 
 4. **Bilans**
    - Chaque lundi à 8 h : le bilan de la semaine (meilleures et moins bonnes publications, dépense pub, ce qu'on garde, ce qu'on change), en notification.

@@ -47,5 +47,5 @@ On ne fait **pas de guerre des prix** : on se démarque par la qualité de l'exp
 L'idée n'est pas de multiplier les sorties, mais de **mieux remplir chaque session et d'augmenter sa rentabilité**. Les entreprises sont l'axe de développement n°1 : elles remplissent la semaine, augmentent le panier moyen et rendent moins dépendant des touristes et des week-ends.
 
 ## Budget marketing actuel
-- Publicité : environ 350 à 400 € par mois, à augmenter progressivement si les campagnes sont rentables.
+- Publicité : 600 € par mois au maximum, toutes campagnes comprises (décision d'Alex, 1/12/2026).
 - Community management : 470 € par mois.

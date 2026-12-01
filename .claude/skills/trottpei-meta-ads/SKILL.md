@@ -20,4 +20,4 @@ Always load `trottpei-marque`, then read `03-meta/protocole-ab.md` (naming, meth
 3. Write the line in `03-meta/journal-tests.md` and update "Ce qui marche".
 4. Recommend: cut the loser, next variable to test, budget change. Ask before changing anything live.
 
-Never put payment details anywhere. Never raise budgets without his go.
+Never put payment details anywhere. Never raise budgets without his go. Monthly cap: 600 € for all ads combined, every month (Alexandre, 1 Dec 2026); always show the month total against it.
