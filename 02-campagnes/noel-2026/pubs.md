@@ -29,7 +29,10 @@
 - **Budget** : 8 €/jour, soit **80 €**.
 - **Audience** : les personnes qui ont interagi avec le compte Instagram ou la page Facebook ces 60 derniers jours (ça inclut les participants du jeu), et celles qui ont vu au moins 50 % d'une vidéo.
 - **Visuel** : le reel [7] « Tu sais pas quoi offrir ? ».
-- **Texte** : « Pas gagné au jeu ? Le lever de soleil, tu peux aussi l'offrir 😉 -10 % jusqu'au 24 décembre, ton bon arrive par mail dans la journée. »
+- **Texte** : « Tu hésites encore ? Le lever de soleil au Volcan, tu peux aussi l'offrir 😉 -10 % jusqu'au 24 décembre, bon valable 12 mois, et ton bon arrive par mail dans la journée. »
+- **Titre** : « Le cadeau qu'on n'oublie pas »
+- Corrigé le 1/12 : plus de mention du jeu (la pub démarre avant le tirage, et on ne met pas le jeu en avant dans une pub).
+- **Indicateur de décision** : coût par bon vendu (lien Stripe avec `?utm_content=RT`).
 - **Bouton** : Acheter
 
 ## Budget total proposé
@@ -38,7 +41,9 @@
 | Bons cadeaux, test A/B | 140 € |
 | Bons cadeaux, gagnant | 100 € |
 | Reciblage | 80 € |
-| **Total** | **320 €** (dans ton budget mensuel habituel de 350-400 €) |
+| **Total** | **320 €** |
+
+Avec New Trafic Campaign (~250 € en décembre), le mois ferait ~570 €, sous le plafond de 600 €.
 
 ## Après la campagne
 Le résultat du test va dans `03-meta/journal-tests.md`, et le bilan (bons vendus, coût par bon vendu) dans la section résultats du brief.
