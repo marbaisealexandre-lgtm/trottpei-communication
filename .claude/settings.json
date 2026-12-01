@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__PlugKit",
+      "ArtifactData",
+      "Artifact"
+    ],
+    "ask": [
+      "mcp__PlugKit__delete_post",
+      "mcp__PlugKit__delete_media",
+      "mcp__PlugKit__delete_profile",
+      "mcp__PlugKit__delete_comment",
+      "mcp__PlugKit__delete_broadcast",
+      "mcp__PlugKit__delete_sequence",
+      "mcp__PlugKit__disconnect_account",
+      "mcp__PlugKit__unpublish_post",
+      "mcp__PlugKit__send_broadcast",
+      "mcp__PlugKit__set_x_billing"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__PlugKit__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/bloque-activation-pub.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

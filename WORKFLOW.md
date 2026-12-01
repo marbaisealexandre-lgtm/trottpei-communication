@@ -57,6 +57,8 @@ Ce fichier passe avant tout le reste, avec `preferences.md`.
 ## Les tâches programmées (à créer dans Claude Code, environnement habituel)
 Heures de La Réunion.
 
+Permissions (`.claude/settings.json`) : les tâches peuvent tout faire dans PlugKit et le cockpit sans demander (programmer, créer les pubs en pause, changer un budget validé). Elles doivent demander pour supprimer, dépublier ou envoyer un message en masse. Un garde-fou (`.claude/hooks/bloque-activation-pub.sh`) refuse toute activation de pub et tout boost : la dépense reste toujours la décision d'Alex.
+
 1. **Préparation (chaque lundi à 7 h)**
    « Lis WORKFLOW.md, preferences.md, le planning et les campagnes en cours. Regarde la file du cockpit. Pour chaque publication ou pub prévue dans les 4 semaines qui viennent et qui n'est pas encore dans la file, prépare-la (texte, visuel avec les vraies photos, vidéo avec le skill story-trottpei si besoin), vérifie-la avec la checklist, corrige ce qui ne passe pas, puis ajoute-la à la file au statut Proposé. Priorité aux 7 prochains jours. Envoie-moi une notification avec le nombre d'éléments à valider. Ne publie rien. »
 
