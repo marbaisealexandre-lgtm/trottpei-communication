@@ -1,16 +1,209 @@
-{"out": "reel2-veille-sortie.mp4",
+{
+ "out": "reel2-veille-sortie-v2.mp4",
  "clips": [
-  {"photo": "src/P04.jpg", "dur": 3.0, "x": 0.62},
-  {"photo": "src/P03.jpg", "dur": 1.8, "x": 0.85},
-  {"photo": "src/P03.jpg", "dur": 1.5, "x": 0.12},
-  {"photo": "src/P30.jpg", "dur": 2.0, "x": 0.1},
-  {"photo": "src/P30.jpg", "dur": 2.8, "x": 0.45}
+  {
+   "photo": "src/P04.jpg",
+   "dur": 2.45,
+   "x": 0.62,
+   "zoom": 0.0012
+  },
+  {
+   "photo": "src/P04.jpg",
+   "dur": 1.23,
+   "x": 0.25,
+   "zoom": 0.0018
+  },
+  {
+   "photo": "src/P03.jpg",
+   "dur": 1.1,
+   "x": 0.85,
+   "zoom": 0.0018,
+   "dim": 0.4
+  },
+  {
+   "photo": "src/P03.jpg",
+   "dur": 1.32,
+   "x": 0.12,
+   "zoom": 0.0018,
+   "dim": 0.4
+  },
+  {
+   "photo": "src/P04.jpg",
+   "dur": 1.72,
+   "x": 0.95,
+   "zoom": 0.0015
+  },
+  {
+   "photo": "src/P30.jpg",
+   "dur": 1.9,
+   "x": 0.1,
+   "zoom": 0.0015
+  },
+  {
+   "photo": "src/P30.jpg",
+   "dur": 2.3,
+   "x": 0.45,
+   "zoom": 0.001
+  }
  ],
  "items": [
-  {"type": "text", "text": "La veille", "at": 0.3, "until": 3.0, "y": 440, "size": "big", "color": "yellow"},
-  {"type": "text", "text": "d'une sortie 👀", "at": 0.5, "until": 3.0, "y": 575, "size": "big", "color": "yellow"},
-  {"type": "text", "text": "Toi, tu n'as plus", "at": 8.45, "until": 11.1, "y": 440, "size": "big"},
-  {"type": "text", "text": "qu'à rouler 🛴", "at": 8.75, "until": 11.1, "y": 575, "size": "big", "color": "yellow"}
+  {
+   "type": "tag",
+   "text": "LA VEILLE",
+   "at": 0.4,
+   "until": 2.45,
+   "y": 430,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "text": "d'une sortie",
+   "at": 0.8,
+   "until": 2.45,
+   "y": 525
+  },
+  {
+   "type": "text",
+   "text": "on charge",
+   "at": 2.48,
+   "until": 3.68,
+   "y": 420,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "les trottinettes",
+   "at": 3.0,
+   "until": 3.68,
+   "y": 510,
+   "color": "yellow"
+  },
+  {
+   "type": "text",
+   "text": "on range",
+   "at": 3.7,
+   "until": 4.78,
+   "y": 420,
+   "size": "mid"
+  },
+  {
+   "type": "tag",
+   "text": "LES CASQUES",
+   "at": 4.3,
+   "until": 4.78,
+   "y": 605,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "text": "on prépare",
+   "at": 4.8,
+   "until": 6.1,
+   "y": 420,
+   "size": "mid",
+   "color": "yellow"
+  },
+  {
+   "type": "text",
+   "text": "la remorque",
+   "at": 5.25,
+   "until": 6.1,
+   "y": 510,
+   "color": "white"
+  },
+  {
+   "type": "text",
+   "text": "on regarde",
+   "at": 6.14,
+   "until": 7.82,
+   "y": 400,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "la météo",
+   "at": 6.7,
+   "until": 7.82,
+   "y": 490
+  },
+  {
+   "type": "tag",
+   "text": "DIX FOIS !",
+   "at": 7.14,
+   "until": 7.82,
+   "y": 705,
+   "style": "orange",
+   "rot": -4,
+   "pad": [
+    44,
+    26
+   ],
+   "size": 80
+  },
+  {
+   "type": "tag",
+   "text": "LE JOUR J",
+   "at": 7.86,
+   "until": 9.72,
+   "y": 430,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "text": "tout est prêt",
+   "at": 8.5,
+   "until": 9.72,
+   "y": 525
+  },
+  {
+   "type": "text",
+   "text": "Toi,",
+   "at": 9.8,
+   "until": 99,
+   "y": 390,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "tu n'as plus qu'à",
+   "at": 10.1,
+   "until": 99,
+   "y": 480
+  },
+  {
+   "type": "tag",
+   "text": "ROULER !",
+   "at": 10.78,
+   "until": 99,
+   "y": 720,
+   "style": "yellow",
+   "size": 130,
+   "rot": -5,
+   "pad": [
+    50,
+    20
+   ]
+  }
  ],
+ "voice": "voice.mp3",
+ "voice_offset": 0.3,
  "music": "music.mp3",
- "end_card": {"dur": 1.6}}
+ "end_card": {
+  "dur": 1.6
+ }
+}

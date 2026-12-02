@@ -10,7 +10,7 @@ spec.json
   "out": "story.mp4",
   "clips": [                                   # in order; each boundary gets a punch zoom + white flash
     {"src": "px/12.mp4", "from": 0.0, "to": 2.2, "speed": 1.0},
-    {"photo": "raw/09.jpg", "dur": 1.7, "x": 0.5}            # photo with a slow push-in; x = horizontal focus 0..1
+    {"photo": "raw/09.jpg", "dur": 1.7, "x": 0.5}            # photo with a slow push-in; x = horizontal focus 0..1; "dim": 0.35 darkens it
                                                # a video clip can end on a freeze frame: "hold": 2.0 (seconds)
   ],
   "items": [                                   # times in seconds of the FINAL video; each item shows from "at" to "until"
@@ -28,7 +28,7 @@ spec.json
 """
 import json, math, subprocess, sys, unicodedata
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parents[4]
 FONTS = ROOT / "assets/fonts"
@@ -131,6 +131,7 @@ def build_base(spec, d):
                 nw = int(h * r); x = int((w - nw) * c.get("x", 0.5)); im = im.crop((x, 0, x + nw, h))
             else:
                 nh = int(w / r); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+            if c.get("dim"): im = ImageEnhance.Brightness(im).enhance(1 - c["dim"])   # darken a busy photo so the text reads
             im.resize((int(W * 1.2), int(H * 1.2))).save(d / f".seg{k:02d}.jpg", quality=95)
             n = int(round(c["dur"] * FPS))
             run("ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(d / f".seg{k:02d}.jpg"), "-vf",
