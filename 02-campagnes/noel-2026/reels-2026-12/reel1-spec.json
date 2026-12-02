@@ -1,27 +1,27 @@
 {
- "out": "reel1-lever-soleil-volcan-v2.mp4",
+ "out": "reel1-lever-soleil-volcan-v3.mp4",
  "clips": [
   {
    "src": "src/V23.mp4",
    "from": 2.6,
-   "to": 4.9,
-   "speed": 1.2
+   "to": 4.74,
+   "speed": 1.0
   },
   {
    "src": "src/V21.mp4",
    "from": 8.5,
-   "to": 10.2,
+   "to": 10.49,
    "speed": 1.2
   },
   {
    "src": "src/V23.mp4",
    "from": 14.0,
-   "to": 15.7,
+   "to": 15.56,
    "speed": 1.2
   },
   {
    "photo": "src/P01.jpg",
-   "dur": 1.8,
+   "dur": 1.85,
    "x": 0.22,
    "zoom": 0.0012,
    "amb": {
@@ -31,22 +31,22 @@
   },
   {
    "photo": "src/P24.jpg",
-   "dur": 2.55,
+   "dur": 1.6,
    "x": 0.5,
    "zoom": 0.0009,
    "amb": {
     "src": "src/V27.mp4",
-    "from": 5.8
+    "from": 5.9
    }
   },
   {
    "photo": "src/P19.jpg",
-   "dur": 2.4,
+   "dur": 2.0,
    "x": 0.5,
    "zoom": 0.0009,
    "amb": {
     "src": "src/V27.mp4",
-    "from": 7.0
+    "from": 7.5
    }
   },
   {
@@ -54,7 +54,7 @@
    "from": 0.0,
    "to": 1.2,
    "speed": 0.8,
-   "hold": 2.75
+   "hold": 2.35
   }
  ],
  "items": [
@@ -62,7 +62,7 @@
    "type": "tag",
    "text": "4 h 30",
    "at": 0.4,
-   "until": 3.33,
+   "until": 3.8,
    "y": 430,
    "style": "yellow",
    "size": 70,
@@ -75,30 +75,30 @@
    "type": "text",
    "text": "départ de nuit",
    "at": 1.2,
-   "until": 1.92,
+   "until": 2.14,
    "y": 530
   },
   {
    "type": "text",
    "text": "direction",
-   "at": 1.95,
-   "until": 3.33,
+   "at": 2.15,
+   "until": 3.8,
    "y": 520,
    "size": "mid"
   },
   {
    "type": "text",
    "text": "le Volcan",
-   "at": 2.2,
-   "until": 3.33,
+   "at": 2.6,
+   "until": 3.8,
    "y": 615,
    "color": "yellow"
   },
   {
    "type": "tag",
-   "text": "6 h 45",
-   "at": 3.4,
-   "until": 4.75,
+   "text": "5 h 30",
+   "at": 3.85,
+   "until": 5.1,
    "y": 430,
    "style": "yellow",
    "size": 70,
@@ -110,22 +110,35 @@
   {
    "type": "text",
    "text": "le soleil sort",
-   "at": 4.86,
-   "until": 6.55,
+   "at": 5.2,
+   "until": 6.95,
    "y": 420
+  },
+  {
+   "type": "tag",
+   "text": "DES NUAGES",
+   "at": 5.96,
+   "until": 6.95,
+   "y": 625,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
   },
   {
    "type": "text",
    "text": "plus personne",
-   "at": 7.4,
-   "until": 9.1,
+   "at": 7.04,
+   "until": 8.55,
    "y": 420
   },
   {
    "type": "text",
    "text": "ne parle.",
-   "at": 7.95,
-   "until": 9.1,
+   "at": 7.64,
+   "until": 8.55,
    "y": 545,
    "size": "huge",
    "color": "yellow",
@@ -134,23 +147,23 @@
   {
    "type": "text",
    "text": "un petit café",
-   "at": 9.2,
-   "until": 11.5,
+   "at": 8.6,
+   "until": 10.55,
    "y": 420,
    "size": "mid"
   },
   {
    "type": "text",
    "text": "face au Volcan",
-   "at": 9.75,
-   "until": 11.5,
+   "at": 9.3,
+   "until": 10.55,
    "y": 510,
    "color": "yellow"
   },
   {
    "type": "text",
    "text": "ce moment-là",
-   "at": 11.6,
+   "at": 10.62,
    "until": 99,
    "y": 390,
    "size": "mid"
@@ -158,7 +171,7 @@
   {
    "type": "tag",
    "text": "À GAGNER POUR 2",
-   "at": 12.5,
+   "at": 11.44,
    "until": 99,
    "y": 560,
    "style": "orange",
@@ -171,23 +184,10 @@
   {
    "type": "text",
    "text": "post épinglé",
-   "at": 14.45,
+   "at": 13.26,
    "until": 99,
    "y": 665,
    "color": "yellow"
-  },
-  {
-   "type": "tag",
-   "text": "DES NUAGES",
-   "at": 5.6,
-   "until": 6.55,
-   "y": 580,
-   "style": "yellow",
-   "size": 70,
-   "pad": [
-    40,
-    18
-   ]
   }
  ],
  "voice": "voice.mp3",
