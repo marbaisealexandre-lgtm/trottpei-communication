@@ -26,7 +26,7 @@ Statut : **brouillon sur WordPress, rien n'est publié.** Créée le 01/12/2026.
 7. **Avis Google** : 3 extraits réels (Zeli, Kyller K., Kelly), copiés mot pour mot depuis le widget d'avis du site + lien vers tous les avis.
 8. **Bouton final** « J'offre une balade » → remonte aux offres.
 
-Style : CSS de la page dans Divi → Réglages de la page → CSS personnalisé (classes `tp-…`).
+Style : CSS de la page dans Divi → Réglages de la page → CSS personnalisé (classes `tp-…`). Couleur d'accent : vert lime #B4E214, celui des boutons du site (demande d'Alex le 02/12), avec le vert profond #003539.
 
 ## Liens Stripe (branchés le 02/12/2026)
 Les 13 liens donnés par Alex ont été ouverts un par un : tous actifs, en euros, au bon montant.
