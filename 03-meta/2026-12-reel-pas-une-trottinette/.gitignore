@@ -1,0 +1,10 @@
+node_modules/
+out/
+# Photos et vidéos : elles restent dans Google Photos (jamais de média client dans le dépôt)
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
+assets/*.mp4
+assets/*.mov
+assets/voixoff.mp3
+!assets/logo.png
