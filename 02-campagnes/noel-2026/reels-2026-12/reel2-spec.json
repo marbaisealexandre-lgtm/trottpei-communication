@@ -1,47 +1,51 @@
 {
- "out": "reel2-veille-sortie-v2.mp4",
+ "out": "reel2-veille-sortie-v3.mp4",
  "clips": [
   {
-   "photo": "src/P04.jpg",
-   "dur": 2.45,
-   "x": 0.62,
+   "photo": "a/raw/33.jpg",
+   "dur": 2.28,
+   "x": 0.88,
    "zoom": 0.0012
   },
   {
-   "photo": "src/P04.jpg",
-   "dur": 1.23,
-   "x": 0.25,
-   "zoom": 0.0018
+   "src": "a/px/12.mp4",
+   "from": 0.6,
+   "to": 2.35,
+   "speed": 1.2
   },
   {
-   "photo": "src/P03.jpg",
-   "dur": 1.1,
-   "x": 0.85,
-   "zoom": 0.0018,
-   "dim": 0.4
+   "src": "a/px/10.mp4",
+   "from": 0.8,
+   "to": 2.48,
+   "speed": 1.2
   },
   {
-   "photo": "src/P03.jpg",
-   "dur": 1.32,
-   "x": 0.12,
-   "zoom": 0.0018,
-   "dim": 0.4
+   "src": "a/px/18.mp4",
+   "from": 9.0,
+   "to": 12.6,
+   "speed": 1.8
   },
   {
-   "photo": "src/P04.jpg",
-   "dur": 1.72,
-   "x": 0.95,
-   "zoom": 0.0015
+   "src": "a/px/24.mp4",
+   "from": 0.2,
+   "to": 1.47,
+   "speed": 1.2
+  },
+  {
+   "src": "a/px/28.mp4",
+   "from": 7.0,
+   "to": 9.18,
+   "speed": 1.6
   },
   {
    "photo": "src/P30.jpg",
-   "dur": 1.9,
+   "dur": 2.26,
    "x": 0.1,
    "zoom": 0.0015
   },
   {
    "photo": "src/P30.jpg",
-   "dur": 2.3,
+   "dur": 2.0,
    "x": 0.45,
    "zoom": 0.001
   }
@@ -51,8 +55,8 @@
    "type": "tag",
    "text": "LA VEILLE",
    "at": 0.4,
-   "until": 2.45,
-   "y": 430,
+   "until": 2.28,
+   "y": 1010,
    "style": "yellow",
    "size": 70,
    "pad": [
@@ -64,38 +68,38 @@
    "type": "text",
    "text": "d'une sortie",
    "at": 0.8,
-   "until": 2.45,
-   "y": 525
+   "until": 2.28,
+   "y": 1100
   },
   {
    "type": "text",
-   "text": "on charge",
-   "at": 2.48,
-   "until": 3.68,
+   "text": "on recharge",
+   "at": 2.32,
+   "until": 3.74,
    "y": 420,
    "size": "mid"
   },
   {
    "type": "text",
    "text": "les trottinettes",
-   "at": 3.0,
-   "until": 3.68,
+   "at": 2.9,
+   "until": 3.74,
    "y": 510,
    "color": "yellow"
   },
   {
    "type": "text",
    "text": "on range",
-   "at": 3.7,
-   "until": 4.78,
+   "at": 3.78,
+   "until": 5.14,
    "y": 420,
    "size": "mid"
   },
   {
    "type": "tag",
    "text": "LES CASQUES",
-   "at": 4.3,
-   "until": 4.78,
+   "at": 4.26,
+   "until": 5.14,
    "y": 605,
    "style": "yellow",
    "size": 70,
@@ -106,55 +110,46 @@
   },
   {
    "type": "text",
-   "text": "on prépare",
-   "at": 4.8,
-   "until": 6.1,
+   "text": "on les monte",
+   "at": 5.18,
+   "until": 7.14,
    "y": 420,
-   "size": "mid",
-   "color": "yellow"
-  },
-  {
-   "type": "text",
-   "text": "la remorque",
-   "at": 5.25,
-   "until": 6.1,
-   "y": 510,
-   "color": "white"
-  },
-  {
-   "type": "text",
-   "text": "on regarde",
-   "at": 6.14,
-   "until": 7.82,
-   "y": 400,
    "size": "mid"
   },
   {
    "type": "text",
-   "text": "la météo",
-   "at": 6.7,
-   "until": 7.82,
-   "y": 490
+   "text": "sur la remorque",
+   "at": 6.0,
+   "until": 7.14,
+   "y": 510,
+   "color": "yellow"
+  },
+  {
+   "type": "text",
+   "text": "on attelle",
+   "at": 7.18,
+   "until": 8.2,
+   "y": 470
   },
   {
    "type": "tag",
-   "text": "DIX FOIS !",
-   "at": 7.14,
-   "until": 7.82,
-   "y": 705,
+   "text": "C'EST PARTI !",
+   "at": 8.24,
+   "until": 9.56,
+   "y": 520,
    "style": "orange",
+   "size": 80,
    "rot": -4,
    "pad": [
     44,
     26
-   ],
-   "size": 80
+   ]
   },
   {
    "type": "tag",
    "text": "LE JOUR J",
-   "at": 7.86,
-   "until": 9.72,
+   "at": 9.6,
+   "until": 11.82,
    "y": 430,
    "style": "yellow",
    "size": 70,
@@ -166,14 +161,14 @@
   {
    "type": "text",
    "text": "tout est prêt",
-   "at": 8.5,
-   "until": 9.72,
+   "at": 10.3,
+   "until": 11.82,
    "y": 525
   },
   {
    "type": "text",
    "text": "Toi,",
-   "at": 9.8,
+   "at": 11.86,
    "until": 99,
    "y": 390,
    "size": "mid"
@@ -181,14 +176,14 @@
   {
    "type": "text",
    "text": "tu n'as plus qu'à",
-   "at": 10.1,
+   "at": 12.3,
    "until": 99,
    "y": 480
   },
   {
    "type": "tag",
    "text": "ROULER !",
-   "at": 10.78,
+   "at": 12.9,
    "until": 99,
    "y": 720,
    "style": "yellow",
@@ -204,6 +199,6 @@
  "voice_offset": 0.3,
  "music": "music.mp3",
  "end_card": {
-  "dur": 1.6
+  "dur": 1.5
  }
 }
