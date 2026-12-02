@@ -11,6 +11,7 @@ spec.json
   "clips": [                                   # in order; each boundary gets a punch zoom + white flash
     {"src": "px/12.mp4", "from": 0.0, "to": 2.2, "speed": 1.0},
     {"photo": "raw/09.jpg", "dur": 1.7, "x": 0.5}            # photo with a slow push-in; x = horizontal focus 0..1
+                                               # a video clip can end on a freeze frame: "hold": 2.0 (seconds)
   ],
   "items": [                                   # times in seconds of the FINAL video; each item shows from "at" to "until"
     {"type": "tag",   "text": "AUJOURD'HUI", "at": 0.3, "until": 2.2, "y": 430, "style": "lime"},     # style lime|orange|yellow, size 52, rot -3
@@ -139,9 +140,10 @@ def build_base(spec, d):
         else:
             sp = c.get("speed", 1.0)
             run("ffmpeg", "-v", "error", "-y", "-ss", str(c["from"]), "-to", str(c["to"]), "-i", str(d / c["src"]), "-vf",
-                f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setpts=PTS/{sp},fps={FPS}",
+                f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setpts=PTS/{sp},fps={FPS}"
+                + (f",tpad=stop_mode=clone:stop_duration={c['hold']}" if c.get("hold") else ""),
                 "-an", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out))
-            dur = (c["to"] - c["from"]) / sp
+            dur = (c["to"] - c["from"]) / sp + c.get("hold", 0)
         if spec.get("ambient"):
             a = d / f".amb{k:02d}.wav"; fx = "afade=t=in:d=0.05,afade=t=out:st=%.3f:d=0.08" % max(0, dur - 0.08)
             src = c if "src" in c else c.get("amb")

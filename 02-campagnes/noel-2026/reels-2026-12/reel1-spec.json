@@ -1,19 +1,201 @@
-{"out": "reel1-lever-soleil-volcan.mp4",
+{
+ "out": "reel1-lever-soleil-volcan-v2.mp4",
  "clips": [
-  {"src": "src/V23.mp4", "from": 21.0, "to": 25.0, "speed": 1.25},
-  {"src": "src/V21.mp4", "from": 12.3, "to": 16.0, "speed": 1.15},
-  {"photo": "src/P24.jpg", "dur": 3.5, "x": 0.5, "zoom": 0.0009, "amb": {"src": "src/V27.mp4", "from": 4.0}},
-  {"photo": "src/P19.jpg", "dur": 2.0, "x": 0.5, "zoom": 0.0009, "amb": {"src": "src/V27.mp4", "from": 7.5}},
-  {"src": "src/V27.mp4", "from": 0.0, "to": 3.6, "speed": 1.0}
+  {
+   "src": "src/V23.mp4",
+   "from": 2.6,
+   "to": 4.9,
+   "speed": 1.2
+  },
+  {
+   "src": "src/V21.mp4",
+   "from": 8.5,
+   "to": 10.2,
+   "speed": 1.2
+  },
+  {
+   "src": "src/V23.mp4",
+   "from": 14.0,
+   "to": 15.7,
+   "speed": 1.2
+  },
+  {
+   "photo": "src/P01.jpg",
+   "dur": 1.8,
+   "x": 0.22,
+   "zoom": 0.0012,
+   "amb": {
+    "src": "src/V27.mp4",
+    "from": 4.0
+   }
+  },
+  {
+   "photo": "src/P24.jpg",
+   "dur": 2.55,
+   "x": 0.5,
+   "zoom": 0.0009,
+   "amb": {
+    "src": "src/V27.mp4",
+    "from": 5.8
+   }
+  },
+  {
+   "photo": "src/P19.jpg",
+   "dur": 2.4,
+   "x": 0.5,
+   "zoom": 0.0009,
+   "amb": {
+    "src": "src/V27.mp4",
+    "from": 7.0
+   }
+  },
+  {
+   "src": "src/V27.mp4",
+   "from": 0.0,
+   "to": 1.2,
+   "speed": 0.8,
+   "hold": 2.75
+  }
  ],
  "items": [
-  {"type": "tag", "text": "4 h 30", "at": 0.3, "until": 6.35, "y": 430, "style": "yellow"},
-  {"type": "text", "text": "Départ de nuit.", "at": 0.6, "until": 6.35, "y": 500, "size": "big", "color": "yellow"},
-  {"type": "tag", "text": "6 h 45", "at": 6.55, "until": 11.9, "y": 430, "style": "yellow"},
-  {"type": "text", "text": "Plus personne", "at": 6.85, "until": 11.9, "y": 500, "size": "big", "color": "yellow"},
-  {"type": "text", "text": "ne parle.", "at": 7.15, "until": 11.9, "y": 635, "size": "big", "color": "yellow"},
-  {"type": "tag", "text": "🎁 À gagner pour 2", "at": 12.1, "until": 15.6, "y": 430, "style": "yellow"},
-  {"type": "text", "text": "post épinglé", "at": 12.4, "until": 15.6, "y": 510, "size": "big", "color": "yellow"}
+  {
+   "type": "tag",
+   "text": "4 h 30",
+   "at": 0.4,
+   "until": 3.33,
+   "y": 430,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "text": "départ de nuit",
+   "at": 1.2,
+   "until": 1.92,
+   "y": 530
+  },
+  {
+   "type": "text",
+   "text": "direction",
+   "at": 1.95,
+   "until": 3.33,
+   "y": 520,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "le Volcan",
+   "at": 2.2,
+   "until": 3.33,
+   "y": 615,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "text": "6 h 45",
+   "at": 3.4,
+   "until": 4.75,
+   "y": 430,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "text": "le soleil sort",
+   "at": 4.86,
+   "until": 6.55,
+   "y": 420
+  },
+  {
+   "type": "text",
+   "text": "plus personne",
+   "at": 7.4,
+   "until": 9.1,
+   "y": 420
+  },
+  {
+   "type": "text",
+   "text": "ne parle.",
+   "at": 7.95,
+   "until": 9.1,
+   "y": 545,
+   "size": "huge",
+   "color": "yellow",
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "un petit café",
+   "at": 9.2,
+   "until": 11.5,
+   "y": 420,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "face au Volcan",
+   "at": 9.75,
+   "until": 11.5,
+   "y": 510,
+   "color": "yellow"
+  },
+  {
+   "type": "text",
+   "text": "ce moment-là",
+   "at": 11.6,
+   "until": 99,
+   "y": 390,
+   "size": "mid"
+  },
+  {
+   "type": "tag",
+   "text": "À GAGNER POUR 2",
+   "at": 12.5,
+   "until": 99,
+   "y": 560,
+   "style": "orange",
+   "rot": -4,
+   "pad": [
+    44,
+    26
+   ]
+  },
+  {
+   "type": "text",
+   "text": "post épinglé",
+   "at": 14.45,
+   "until": 99,
+   "y": 665,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "text": "DES NUAGES",
+   "at": 5.6,
+   "until": 6.55,
+   "y": 580,
+   "style": "yellow",
+   "size": 70,
+   "pad": [
+    40,
+    18
+   ]
+  }
  ],
- "music": "music.mp3", "music_volume": 0.35, "ambient": 1.0, "lufs": -16,
- "end_card": {"dur": 1.6}}
+ "voice": "voice.mp3",
+ "voice_offset": 0.3,
+ "music": "music.mp3",
+ "music_volume": 0.5,
+ "ambient": 0.8,
+ "end_card": {
+  "dur": 1.6
+ }
+}
