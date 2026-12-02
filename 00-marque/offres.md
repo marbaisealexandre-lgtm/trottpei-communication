@@ -58,8 +58,8 @@ Saint-Pierre (confirmé par Alex le 30/11/2026) : **57 € la balade seule, 65 �
 
 ## Bons cadeaux
 - **Deux types** : un bon d'une valeur libre (le bénéficiaire choisit son expérience) et un bon pour une balade précise (Saint-Pierre, Volcan, lever de soleil, Entre-Deux ou expérience premium), sans forcément afficher le prix.
-- **Validité : 12 mois pour tous les bons** (décision d'Alex, déjà écrite dans les CGV). Le bon Saint-Pierre comprend la visite et la dégustation à la Saga du Rhum.
-- **Achat** : liens de paiement Stripe (un par balade), puis bon PDF avec un code Amelia à usage unique, envoyé dans la journée. Fonctionnement : `02-campagnes/noel-2026/process-bon-cadeau.md`.
+- **Validité : 12 mois pour tous les bons** (décision d'Alex, déjà écrite dans les CGV). Deux bons Saint-Pierre : la balade seule (57 €) et la balade avec visite et dégustation à la Saga du Rhum (65 €).
+- **Achat** : liens de paiement Stripe (un par balade, liste dans `05-seo-blog/articles/2026-12-page-bons-cadeaux.md`), puis bon PDF avec un code Amelia à usage unique, envoyé dans la journée. Fonctionnement : `02-campagnes/noel-2026/process-bon-cadeau.md`.
 - Le bon doit être assez beau pour qu'on soit fier de l'offrir.
 
 ## Ce qu'on ne fait plus

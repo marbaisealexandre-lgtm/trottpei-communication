@@ -16,38 +16,38 @@ Statut : **brouillon sur WordPress, rien n'est publié.** Créée le 01/12/2026.
 
 ## Structure (une section Divi par bloc, nommée dans le builder)
 1. **Accroche** : « Un cadeau qui se vit, pas qui s'emballe » + boutons « Je choisis mon bon » / « Comment ça marche ? » + « Plus de 230 avis 5 étoiles sur Google ».
-2. **BLOC NOËL** (section « 2 · BLOC NOËL – à masquer après le 24/12 ») : bandeau -10 % jusqu'au 24/12 inclus, 4 bons :
-   Saint-Pierre + Saga du Rhum 65 € → 58,50 € · Volcan 90 € → 81 € · Lever de soleil 105 € → 94,50 € · Entre-Deux 100 € → 90 €.
+2. **BLOC NOËL** (section « 2 · BLOC NOËL – à masquer après le 24/12 ») : bandeau -10 % jusqu'au 24/12 inclus, 5 bons :
+   Saint-Pierre 57 € → 51,30 € · Saint-Pierre + Saga du Rhum 65 € → 58,50 € · Volcan 90 € → 81 € · Lever de soleil 105 € → 94,50 € · Entre-Deux 100 € → 90 €.
    **Se masque tout seul le 25/12 à 0 h (heure de La Réunion)**, et les boutons « J'offre une balade » renvoient alors vers les bons de l'année. Pour le retirer à la main : Divi → section 2 → supprimer (ou Visibilité → désactiver sur tous les appareils).
 3. **Bons cadeaux balade** (toute l'année) : Saint-Pierre 57 € · Saint-Pierre + Saga du Rhum 65 € · Volcan 90 € / lever de soleil 105 € · Entre-Deux 100 €.
-4. **Montant libre** : 50 € / 100 € / 150 € / Autre montant.
+4. **Montant libre** : 50 € / 100 € / 150 €.
 5. **Comment ça marche** (3 étapes).
-6. **Infos pratiques** (FAQ) : validité 12 mois, 14 ans, 110 kg (95 kg conseillé à l'Entre-Deux), chaussures fermées, météo, plusieurs personnes, réservation avec le code, groupes et entreprises (sur mesure), 0693 05 66 05 · contact@trott-pei.com.
+6. **Infos pratiques** (FAQ) : validité 12 mois, 14 ans, 110 kg (95 kg conseillé à l'Entre-Deux), chaussures fermées, météo, plusieurs personnes, réservation avec le code, groupes et entreprises (sur mesure), 0693 05 66 05 (aussi sur WhatsApp) · contact@trott-pei.com.
 7. **Avis Google** : 3 extraits réels (Zeli, Kyller K., Kelly), copiés mot pour mot depuis le widget d'avis du site + lien vers tous les avis.
 8. **Bouton final** « J'offre une balade » → remonte aux offres.
 
 Style : CSS de la page dans Divi → Réglages de la page → CSS personnalisé (classes `tp-…`).
 
-## Liens Stripe à brancher (13 boutons)
-Aucun lien Stripe n'existe encore sur le site. Chaque bouton pointe pour l'instant vers une ancre à remplacer :
+## Liens Stripe (branchés le 02/12/2026)
+Les 13 liens donnés par Alex ont été ouverts un par un : tous actifs, en euros, au bon montant.
 
-| Bouton | Ancre provisoire | Lien Stripe |
+| Bouton | Montant vérifié | Lien |
 |---|---|---|
-| Noël · Saint-Pierre + Saga 58,50 € | `#stripe-a-completer-noel-stp` | [À COMPLÉTER] |
-| Noël · Volcan 81 € | `#stripe-a-completer-noel-vol` | [À COMPLÉTER] |
-| Noël · Lever de soleil 94,50 € | `#stripe-a-completer-noel-lev` | [À COMPLÉTER] |
-| Noël · Entre-Deux 90 € | `#stripe-a-completer-noel-edx` | [À COMPLÉTER] |
-| Saint-Pierre 57 € | `#stripe-a-completer-sp` | [À COMPLÉTER] |
-| Saint-Pierre + Saga 65 € | `#stripe-a-completer-sp-saga` | [À COMPLÉTER] |
-| Volcan 90 € | `#stripe-a-completer-vol` | [À COMPLÉTER] |
-| Lever de soleil 105 € | `#stripe-a-completer-lev` | [À COMPLÉTER] |
-| Entre-Deux 100 € | `#stripe-a-completer-edx` | [À COMPLÉTER] |
-| Montant libre 50 € | `#stripe-a-completer-libre-50` | [À COMPLÉTER] |
-| Montant libre 100 € | `#stripe-a-completer-libre-100` | [À COMPLÉTER] |
-| Montant libre 150 € | `#stripe-a-completer-libre-150` | [À COMPLÉTER] |
-| Montant libre · autre montant | `#stripe-a-completer-libre-autre` | [À COMPLÉTER] |
+| Noël · Saint-Pierre | 51,30 € | https://buy.stripe.com/cNi00k6HU0XDgALdETcZa1Z |
+| Noël · Saint-Pierre + Saga du Rhum | 58,50 € | https://buy.stripe.com/6oU8wQc2e35Ldoz9oDcZa21 |
+| Noël · Volcan | 81 € | https://buy.stripe.com/fZu5kEc2e8q51FReIXcZa1Y |
+| Noël · Lever de soleil | 94,50 € | https://buy.stripe.com/00w28s4zMgWBesDbwLcZa20 |
+| Noël · Entre-Deux (Dimitile) | 90 € | https://buy.stripe.com/dRm28s0jw9u93NZ44jcZa1X |
+| Saint-Pierre | 57 € | https://buy.stripe.com/28E00keam49P1FRasHcZa24 |
+| Saint-Pierre + Saga du Rhum | 65 € | https://buy.stripe.com/8x23cwd6i7m14S36crcZa22 |
+| Volcan | 90 € | https://buy.stripe.com/4gM4gA8Q2fSxdoz7gvcZa25 |
+| Lever de soleil | 105 € | https://buy.stripe.com/bJebJ27LY49Pacn9oDcZa23 |
+| Entre-Deux (Dimitile) | 100 € | https://buy.stripe.com/00waEYc2efSxesDdETcZa26 |
+| Montant libre 50 € | 50 € | https://buy.stripe.com/00w5kE2rE0XD4S3bwLcZa27 |
+| Montant libre 100 € | 100 € | https://buy.stripe.com/28E4gAfeqfSx1FR7gvcZa28 |
+| Montant libre 150 € | 150 € | https://buy.stripe.com/9B6cN61nA8q53NZ8kzcZa29 |
 
-Réglages de chaque lien : voir `02-campagnes/noel-2026/process-bon-cadeau.md`.
+Le 25/12, les 5 liens « Noël » sont à désactiver dans Stripe (le bloc Noël se masque tout seul sur la page).
 
 ## Menu principal (proposition, pas encore fait)
 Ajouter « Bons cadeaux » entre « Tarifs » et « Galerie », le jour de la publication (pas avant : le lien mènerait à une page vide).
@@ -59,8 +59,9 @@ Ajouter « Bons cadeaux » entre « Tarifs » et « Galerie », le jour de la pu
 - ✔ Vraies photos de la médiathèque, texte alternatif sur chaque image.
 - ✔ Responsive testé à 1440 px et sur iPhone 13 : pas de défilement horizontal, toutes les images chargent, ancres OK.
 - ✔ Masquage automatique du bloc Noël testé (visible le 24/12 à 23 h 30, masqué le 25/12 à 0 h 30).
-- ⚠ Liens Stripe : aucun fourni, les 13 boutons ne mènent encore nulle part.
-- ⚠ Bon Saint-Pierre seul à 57 € : `offres.md` disait que le bon Saint-Pierre comprend la Saga du Rhum. À confirmer.
-- ⚠ Montants libres 50 / 100 / 150 € : repris de ton exemple, à confirmer.
-- ⚠ « 230+ avis » : le widget du site en affiche encore 200. Chiffre à revérifier sur Google avant publication.
-- ⚠ WhatsApp : pas de numéro WhatsApp confirmé, la page affiche le téléphone et le mail.
+- ✔ 13 liens Stripe actifs, montants vérifiés, branchés sur les 13 boutons (aucun lien provisoire restant).
+- ✔ Bon Saint-Pierre seul (57 €, Noël 51,30 €) : confirmé par les liens Stripe d'Alex.
+- ✔ Montants libres 50 / 100 / 150 € : confirmés par Alex (pas de bouton « autre montant »).
+- ✔ « 230+ avis » : confirmé par Alex le 02/12.
+- ✔ WhatsApp sur le 0693 05 66 05 : confirmé par Alex, ajouté dans la FAQ et la ligne contact.
+- Statut : brouillon, en attente du « go » d'Alex pour publier et ajouter le lien au menu.

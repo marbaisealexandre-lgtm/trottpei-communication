@@ -31,7 +31,7 @@ Ce fichier passe avant tout le reste, avec `preferences.md`.
 
 **Faits**
 - [ ] Chaque prix, date, horaire, nom de client ou de partenaire vient d'Alex ou du dossier de com. Rien d'inventé. Un doute = ⚠ dans `verif`.
-- [ ] Bons cadeaux valables 12 mois. Prix de Noël : Saint-Pierre 58,50 €, Volcan 81 €, lever de soleil 94,50 €, Entre-Deux 90 € (jusqu'au 24/12).
+- [ ] Bons cadeaux valables 12 mois. Prix de Noël : Saint-Pierre 51,30 € (balade seule), Saint-Pierre + Saga du Rhum 58,50 €, Volcan 81 €, lever de soleil 94,50 €, Entre-Deux 90 € (jusqu'au 24/12).
 - [ ] Noms d'entreprises clientes : seulement ceux qu'Alex a confirmés pour une publication.
 
 **Visuel**

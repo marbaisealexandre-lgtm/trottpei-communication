@@ -7,7 +7,7 @@
 - **SIREN** 939 275 046, **SIRET** 939 275 046 00026, RCS Saint-Pierre-de-la-Réunion
 - **TVA intracommunautaire** : FR79939275046
 - **Code NAF** : 7721Z (location et location-bail d'articles de loisirs et de sport)
-- **Contact** : contact@trott-pei.com · 0693 05 66 05 · trott-pei.com
+- **Contact** : contact@trott-pei.com · 0693 05 66 05 (aussi sur WhatsApp) · trott-pei.com
 
 ## L'histoire (pour la page « À propos », LinkedIn, la presse)
 Avant La Réunion, Alex était chef des ventes de véhicules neufs chez Citroën à Dijon. Il a choisi de changer de vie et d'entreprendre une activité qui réunit le plaisir, la nature, les rencontres et le partage. Avec TROTT'PÉI, il veut faire découvrir La Réunion autrement, en proposant une vraie expérience plutôt qu'une simple activité touristique. Ce qui le motive : voir les gens repartir avec le sourire et des souvenirs qu'ils garderont longtemps.
