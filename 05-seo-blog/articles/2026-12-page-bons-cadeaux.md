@@ -1,6 +1,6 @@
 # Page « Bons cadeaux » (trott-pei.com)
 
-Statut : **brouillon sur WordPress, rien n'est publié.** Créée le 01/12/2026.
+Statut : **publiée le 02/12/2026** sur https://www.trott-pei.com/bons-cadeaux/ (go d'Alex), lien « Bons cadeaux » ajouté au menu principal entre Tarifs et Galerie. Créée le 01/12/2026.
 
 - Page WordPress n° **4135**, adresse prévue : `https://www.trott-pei.com/bons-cadeaux/`
 - Modifier : `https://www.trott-pei.com/wp-admin/post.php?post=4135&action=edit` (bouton « Utiliser Divi Builder »)
@@ -49,8 +49,8 @@ Les 13 liens donnés par Alex ont été ouverts un par un : tous actifs, en euro
 
 Le 25/12, les 5 liens « Noël » sont à désactiver dans Stripe (le bloc Noël se masque tout seul sur la page).
 
-## Menu principal (proposition, pas encore fait)
-Ajouter « Bons cadeaux » entre « Tarifs » et « Galerie », le jour de la publication (pas avant : le lien mènerait à une page vide).
+## Menu principal
+« Bons cadeaux » ajouté entre « Tarifs » et « Galerie » le 02/12/2026 (élément de menu n° 4142).
 
 ## Vérification
 - ✔ Tutoiement partout, ton chaleureux, pas de téléachat.
@@ -64,4 +64,5 @@ Ajouter « Bons cadeaux » entre « Tarifs » et « Galerie », le jour de la pu
 - ✔ Montants libres 50 / 100 / 150 € : confirmés par Alex (pas de bouton « autre montant »).
 - ✔ « 230+ avis » : confirmé par Alex le 02/12.
 - ✔ WhatsApp sur le 0693 05 66 05 : confirmé par Alex, ajouté dans la FAQ et la ligne contact.
-- Statut : brouillon, en attente du « go » d'Alex pour publier et ajouter le lien au menu.
+- ✔ Publiée le 02/12 après le go d'Alex. Vérifiée en ligne (ordi + iPhone) : 13 boutons Stripe, titre et méta-description Yoast, page indexable, canonique OK.
+- ⚠ Avec 10 entrées, le menu passe sur 2 lignes sur un écran d'ordinateur de 1440 px : à régler (proposition faite à Alex).
