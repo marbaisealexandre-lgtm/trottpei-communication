@@ -6,5 +6,5 @@ assets/*.jpeg
 assets/*.png
 assets/*.mp4
 assets/*.mov
-assets/voixoff.mp3
 !assets/logo.png
+!assets/decal-panneau.png

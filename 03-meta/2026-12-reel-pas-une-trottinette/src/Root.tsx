@@ -12,9 +12,9 @@ import {ReelProps} from './types';
 export const PARAMETRES: ReelProps = {
 	hook: 'magritte', // 'magritte' ou 'pei'
 	noel: true,
-	PUISSANCE_MOTEURS: '', // vide = non affiché
-	AUTONOMIE: '', // vide = non affiché
-	voixOff: false, // true = joue assets/voixoff.mp3
+	PUISSANCE_MOTEURS: '1500 W', // vide = non affiché
+	AUTONOMIE: '50 km', // vide = non affiché
+	voixOff: true, // true = joue assets/voixoff.mp3 (ou voixoff-pei.mp3 si hook = 'pei')
 	dispo: [],
 };
 

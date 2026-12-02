@@ -1,6 +1,6 @@
 # Reel « Ceci n'est pas une trottinette » (décembre 2026)
 
-Reel / TikTok vertical 1080×1920, 30 i/s, 30 s. Fait avec Remotion (React) et une trottinette en 3D (Three.js).
+Reel / TikTok vertical 1080×1920, 30 i/s, 30 s. Fait avec Remotion (React) et **notre trottinette modélisée en 3D** (Three.js), avec la voix de Grégory.
 
 | Scène | Temps | Fichier |
 |---|---|---|
@@ -26,9 +26,9 @@ Dans `src/Root.tsx`, bloc `PARAMETRES` (ou dans le Studio, panneau de droite) :
 |---|---|---|
 | `hook` | `'magritte'` / `'pei'` | « Ceci n'est pas une trottinette. » ou « Lé pa in trottinette… lé in TROTT'PÉI ! » |
 | `noel` | `true` / `false` | Bandeau orange « 🎁 Idée cadeau de Noël : bons cadeaux disponibles » |
-| `PUISSANCE_MOTEURS` | texte, vide par défaut | Affiché à la fin de la 3D seulement s'il est rempli |
-| `AUTONOMIE` | texte, vide par défaut | Idem |
-| `voixOff` | `true` / `false` | Joue `assets/voixoff.mp3` (musique baissée, textes gardés comme sous-titres) |
+| `PUISSANCE_MOTEURS` | `'1500 W'` (vide = pas affiché) | Affiché à la fin de la 3D |
+| `AUTONOMIE` | `'50 km'` (vide = pas affiché) | Idem |
+| `voixOff` | `true` / `false` | Joue la voix de Grégory (`voixoff.mp3`, ou `voixoff-pei.mp3` avec `hook: 'pei'`), musique baissée, textes gardés comme sous-titres |
 
 Sans toucher au code : `npx remotion render TrottpeiReel out/reel-pei.mp4 --props='{"hook":"pei","noel":false}'`
 
@@ -49,11 +49,16 @@ Si un média manque, un écran « À REMPLACER : … » s'affiche à sa place.
 | `s4-grand-sourire` | Grand sourire | n° 06 |
 | `logo.png` | Logo de fin (jaune, sans fond) | `00-marque/logos/declinaisons/logo-jaune-transparent.png` |
 | `musique.mp3` | Musique (ElevenLabs, libre de droits) | supprime-la pour un reel sans musique |
-| `voixoff.mp3` | Voix off (si `voixOff: true`) | à fournir |
+| `voixoff.mp3` / `voixoff-pei.mp3` | Voix de Grégory (ElevenLabs), calée phrase par phrase sur les scènes | texte : `scripts/voixoff-texte.txt`, calage : `scripts/montage-voix.py` |
+| `decal-panneau.png` | Autocollant TROTT'PÉI de la colonne (3D) | généré avec le logo de `00-marque` |
 | `sfx/*.mp3` | Bruitages : buzzer, whoosh, impact, suspense, boing (ressort), zap (moteurs), pop | ElevenLabs |
 
 Les photos ne sont **pas** dans le dépôt (règle : pas de photos de clients sur GitHub). Elles viennent de l'album Google Photos « Album partagé » du 02/12/2026 ; numéros ci-dessus = ordre dans l'album.
 Le cadrage 9:16 de chaque photo se règle dans `src/media.ts` (`cadrage: '30% 50%'` = on garde plutôt la gauche).
+
+## La trottinette 3D
+Modélisée d'après les photos de la flotte (album du 02/12) : cadre vert sauge (colonne inclinée + plateau perforé), panneau vert foncé avec le logo TROTT'PÉI, bande jaune, fourche suspendue à arceau, bras oscillant à boucle et amortisseur à air horizontal (corps noir, bague bleue, molette rouge), pneus 24 × 4.0 à gros crampons, jantes noires à rayons, deux moteurs-moyeux et freins à disque.
+Pièces et cotes : `src/three/Trottinette.tsx` et `src/three/timeline.ts`. Déroulé : un tour complet, zoom fourche (elle s'enfonce et rebondit), zoom amortisseur, moteur avant puis arrière qui s'allument, dézoom avec un petit saut et les deux moteurs allumés.
 
 ## Changer un texte
 Les textes sont écrits en clair dans chaque fichier de scène (`src/scenes/…`). Les couleurs et les zones de sécurité sont dans `src/theme.ts`, le déroulé de la 3D (temps, caméra, ressorts, moteurs) dans `src/three/timeline.ts`.

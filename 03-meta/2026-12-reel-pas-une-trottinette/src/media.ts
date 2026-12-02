@@ -85,6 +85,7 @@ export const PLANS = {
 export const LOGO = 'logo.png';
 export const MUSIQUE = 'musique.mp3';
 export const VOIX_OFF = 'voixoff.mp3';
+export const VOIX_OFF_PEI = 'voixoff-pei.mp3';
 export const SFX = {
 	buzzer: 'sfx/buzzer.mp3',
 	whoosh: 'sfx/whoosh.mp3',
@@ -101,6 +102,7 @@ export const FICHIERS_A_VERIFIER: string[] = [
 	LOGO,
 	MUSIQUE,
 	VOIX_OFF,
+	VOIX_OFF_PEI,
 	...Object.values(SFX),
 ];
 

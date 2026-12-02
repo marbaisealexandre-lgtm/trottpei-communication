@@ -1,8 +1,8 @@
 import React from 'react';
 import {Audio, Sequence, interpolate, staticFile} from 'remotion';
-import {MUSIQUE, SFX, VOIX_OFF} from './media';
+import {MUSIQUE, SFX, VOIX_OFF, VOIX_OFF_PEI} from './media';
 import {DEVINETTE} from './scenes/Scene2Devinette';
-import {T} from './three/timeline';
+import {SAUT, T} from './three/timeline';
 import {ReelProps} from './types';
 import {SCENES} from './scenes';
 
@@ -25,8 +25,9 @@ export const Sons: React.FC<{props: ReelProps}> = ({props}) => {
 	const s5 = SCENES.action.from;
 	const d = DEVINETTE;
 	const musique = dispo.includes(MUSIQUE);
-	const voix = props.voixOff && dispo.includes(VOIX_OFF);
-	const base = (voix ? 0.22 : 0.5) * GAIN;
+	const fichierVoix = props.hook === 'pei' && dispo.includes(VOIX_OFF_PEI) ? VOIX_OFF_PEI : VOIX_OFF;
+	const voix = props.voixOff && dispo.includes(fichierVoix);
+	const base = (voix ? 0.28 : 0.5) * GAIN;
 	return (
 		<>
 			{musique && (
@@ -39,7 +40,7 @@ export const Sons: React.FC<{props: ReelProps}> = ({props}) => {
 					}
 				/>
 			)}
-			{voix && <Audio src={staticFile(VOIX_OFF)} volume={0.95} />}
+			{voix && <Audio src={staticFile(fichierVoix)} volume={1} />}
 
 			{/* scène 1 */}
 			<Son f={4} src={SFX.impact} dispo={dispo} volume={0.6} />
@@ -59,6 +60,8 @@ export const Sons: React.FC<{props: ReelProps}> = ({props}) => {
 			<Son f={s3 + T.moteurAv[0] + 8} src={SFX.zap} dispo={dispo} volume={0.6} />
 			<Son f={s3 + T.moteurAr[0] + 8} src={SFX.zap} dispo={dispo} volume={0.6} />
 			<Son f={s3 + T.final[0] + 10} src={SFX.zap} dispo={dispo} volume={0.8} />
+			<Son f={s3 + SAUT[0]} src={SFX.whoosh} dispo={dispo} volume={0.5} />
+			<Son f={s3 + SAUT[1]} src={SFX.boing} dispo={dispo} volume={0.6} />
 			{/* scène 4 */}
 			<Son f={SCENES.message.from} src={SFX.whoosh} dispo={dispo} volume={0.5} />
 			{/* scène 5 */}

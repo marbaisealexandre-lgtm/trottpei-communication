@@ -30,7 +30,7 @@ const Studio: React.FC = () => {
 	useMemo(() => {
 		const pmrem = new THREE.PMREMGenerator(gl);
 		scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-		scene.environmentIntensity = 0.55;
+		scene.environmentIntensity = 0.42;
 		pmrem.dispose();
 	}, [gl, scene]);
 	return null;
@@ -84,6 +84,7 @@ const Monde: React.FC = () => {
 				<meshBasicMaterial color="#000" transparent opacity={0.28} depthWrite={false} />
 			</mesh>
 			<group position={[0, m.y, 0]} rotation={[0, m.rotY, 0]} scale={m.echelle}>
+				<group rotation={[0, 0, m.cabre]}>
 				<Trottinette
 					compressionAv={compressionAv(f)}
 					compressionAr={compressionAr(f)}
@@ -93,6 +94,7 @@ const Monde: React.FC = () => {
 					lueurAr={lueurAr(f)}
 					temps={f}
 				/>
+				</group>
 			</group>
 		</>
 	);
@@ -173,7 +175,7 @@ export const Scene3Revelation3D: React.FC<{props: ReelProps}> = ({props}) => {
 			)}
 
 			{/* 2-4. Détails */}
-			<Legende texte="Suspension avant" point={POINTS.ressortAv} debut={T.fourche[0] + 12} fin={T.fourche[1]} boite={{x: 540, y: 420}} />
+			<Legende texte="Suspension avant" point={POINTS.fourche} debut={T.fourche[0] + 12} fin={T.fourche[1]} boite={{x: 540, y: 420}} />
 			<Legende texte="Suspension arrière" point={POINTS.amorto} debut={T.amorto[0] + 12} fin={T.amorto[1]} boite={{x: 540, y: 420}} />
 			<Legende texte="Moteur avant ⚡" point={POINTS.moteurAv} debut={T.moteurAv[0] + 2} fin={T.moteurAv[1]} boite={{x: 540, y: 420}} couleur={C.vertTropical} />
 			<Legende texte="Moteur arrière ⚡" point={POINTS.moteurAr} debut={T.moteurAr[0] + 2} fin={T.moteurAr[1]} boite={{x: 540, y: 420}} couleur={C.vertTropical} />
@@ -187,7 +189,7 @@ export const Scene3Revelation3D: React.FC<{props: ReelProps}> = ({props}) => {
 			)}
 			<Legende texte="Pneus tout-terrain" point={POINTS.pneu} debut={T.final[0] + 22} fin={T.final[1] + 1} boite={{x: 620, y: 1450}} />
 			{specs.length > 0 && f >= T.final[0] + 30 && (
-				<div style={{position: 'absolute', top: 1290, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 24, transform: `scale(${pop(f, T.final[0] + 30)})`}}>
+				<div style={{position: 'absolute', top: SAFE_TOP + 355, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 24, transform: `scale(${pop(f, T.final[0] + 30)})`}}>
 					{specs.map((s) => (
 						<div
 							key={s.k}
