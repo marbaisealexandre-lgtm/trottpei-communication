@@ -13,16 +13,19 @@ spec.json
     {"photo": "raw/09.jpg", "dur": 1.7, "x": 0.5}            # photo with a slow push-in; x = horizontal focus 0..1
   ],
   "items": [                                   # times in seconds of the FINAL video; each item shows from "at" to "until"
-    {"type": "tag",   "text": "AUJOURD'HUI", "at": 0.3, "until": 2.2, "y": 430, "style": "lime"},     # style lime|orange, size 52, rot -3
-    {"type": "text",  "text": "on a accueilli…", "at": 0.8, "until": 2.2, "y": 520, "size": "big"},  # size big|mid|huge, color white|lime
+    {"type": "tag",   "text": "AUJOURD'HUI", "at": 0.3, "until": 2.2, "y": 430, "style": "lime"},     # style lime|orange|yellow, size 52, rot -3
+    {"type": "text",  "text": "on a accueilli…", "at": 0.8, "until": 2.2, "y": 520, "size": "big"},  # size big|mid|huge, color white|lime|yellow
     {"type": "heart", "at": 2.5, "until": 3.5, "y": 588, "after": "d'Auteuil"}                          # or "x": 540; "r": 44
   ],
   "voice": "voice.mp3", "voice_offset": 0.3,   # optional
-  "music": "music.mp3",                        # optional, ducked under the voice
+  "music": "music.mp3",                        # optional, ducked under the voice; "music_volume": 0.9
+  "ambient": 1.0,                              # optional: keep the clips' own sound at this volume (son d'ambiance);
+                                               #   a photo clip can borrow some with "amb": {"src": "x.mp4", "from": 3.0}
+  "lufs": -14,                                 # optional loudness target
   "end_card": {"dur": 1.6}                     # logo + "Explorez La Réunion autrement" + "trott-pei.com"
 }
 """
-import json, math, subprocess, sys
+import json, math, subprocess, sys, unicodedata
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 
@@ -31,7 +34,50 @@ FONTS = ROOT / "assets/fonts"
 LOGO = ROOT / "assets/Logo-1-1.png"
 W, H, FPS = 1080, 1920, 30
 LIME, TEAL, WHITE, ORANGE, GREEN = (181, 230, 29), (0, 53, 57), (255, 255, 255), (255, 105, 0), (43, 182, 115)
+YELLOW = (227, 239, 38)   # jaune signature #E3EF26 (camion, tee-shirts)
+COLORS = {"white": WHITE, "lime": LIME, "yellow": YELLOW, "orange": ORANGE}
+TAGS = {"lime": (LIME, TEAL), "orange": (ORANGE, WHITE), "yellow": (YELLOW, TEAL)}
 font = lambda n, s: ImageFont.truetype(str(FONTS / n), s)
+EMOJI_FONTS = [FONTS / "NotoColorEmoji.ttf", Path("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")]
+
+def is_emoji(ch):
+    o = ord(ch)
+    return o in (0xFE0F, 0x200D, 0x20E3) or 0x1F000 <= o <= 0x1FAFF or 0x2600 <= o <= 0x27BF or 0x2B00 <= o <= 0x2BFF or 0x2300 <= o <= 0x23FF
+
+def emoji_img(run, h):
+    for f in EMOJI_FONTS:
+        if f.exists():
+            ef = ImageFont.truetype(str(f), 109)
+            im = Image.new("RGBA", (160 * len(run), 160), (0, 0, 0, 0))
+            ImageDraw.Draw(im).text((10, 10), run, font=ef, embedded_color=True)
+            im = im.crop(im.getbbox())
+            return im.resize((max(1, int(im.width * h / im.height)), h), Image.LANCZOS)
+    return None
+
+def text_img(text, fnt, fill):
+    """One line of text (emoji allowed) on a transparent tile; top edge = font ascender, like ImageDraw.text."""
+    runs, cur = [], ""
+    for ch in text:
+        e = is_emoji(ch)
+        if cur and e != is_emoji(cur[-1]) and not (ch in "\u200d\ufe0f"): runs.append(cur); cur = ""
+        cur += ch
+    if cur: runs.append(cur)
+    asc, desc = fnt.getmetrics(); size = fnt.size; eh = int(size * 0.92)
+    pieces, x = [], 0
+    for r in runs:
+        if is_emoji(r[0]):
+            im = emoji_img(r, eh)
+            if im is None: continue
+            x += int(size * 0.12); pieces.append((im, x, asc + int(size * 0.08) - eh)); x += im.width + int(size * 0.06)
+        else:
+            x += 0 if not pieces else 0
+            pieces.append((r, x, 0)); x += int(fnt.getlength(r))
+    w = max(1, x + 4); top = min([0] + [p[2] for p in pieces]); hh = asc + desc - top + 4
+    tile = Image.new("RGBA", (w, hh), (0, 0, 0, 0)); d = ImageDraw.Draw(tile)
+    for p, px, py in pieces:
+        if isinstance(p, str): d.text((px, py - top), p, font=fnt, fill=fill)
+        else: tile.alpha_composite(p, (px, py - top))
+    return tile, top
 SIZES = {"big": ("InterDisplay-BlackItalic.otf", 112), "mid": ("InterDisplay-BlackItalic.otf", 84),
          "huge": ("InterDisplay-BlackItalic.otf", 150), "top": ("InterDisplay-BlackItalic.otf", 130)}
 
@@ -49,10 +95,10 @@ def heart(d, cx, cy, r, fill):
 def label(img, text, fnt, cx, y, t, bg, fg, pad=(34, 18), rot=-3):
     if t <= 0: return
     s = back(min(1, t / 0.28))
-    tw = fnt.getbbox(text); w, h = tw[2] - tw[0] + 2 * pad[0], tw[3] - tw[1] + 2 * pad[1]
+    ti, _ = text_img(text, fnt, fg); tw = ti.getbbox(); w, h = tw[2] - tw[0] + 2 * pad[0], tw[3] - tw[1] + 2 * pad[1]
     tile = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); td = ImageDraw.Draw(tile)
     td.rounded_rectangle([20, 20, 20 + w, 20 + h], radius=22, fill=bg)
-    td.text((20 + pad[0] - tw[0], 20 + pad[1] - tw[1]), text, font=fnt, fill=fg)
+    tile.alpha_composite(ti, (20 + pad[0] - tw[0], 20 + pad[1] - tw[1]))
     tile = tile.rotate(rot, resample=Image.BICUBIC, expand=True)
     sw, sh = max(1, int(tile.width * s)), max(1, int(tile.height * s))
     tile = tile.resize((sw, sh), Image.BICUBIC)
@@ -63,18 +109,19 @@ def label(img, text, fnt, cx, y, t, bg, fg, pad=(34, 18), rot=-3):
 def shadow_text(img, text, fnt, cx, y, t, fill=WHITE, rise=60):
     if t <= 0: return
     p = ease(min(1, t / 0.3)); yy = y + (1 - p) * rise
-    layer = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
-    bb = fnt.getbbox(text); x = cx - (bb[2] - bb[0]) / 2 - bb[0]
-    sh = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((x, yy + 6), text, font=fnt, fill=(0, 0, 0, 150))
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ti, top = text_img(text, fnt, fill); bb = ti.getbbox() or (0, 0, 1, 1); x = int(cx - (bb[2] - bb[0]) / 2 - bb[0]); y0 = int(yy + top)
+    sa = Image.new("RGBA", ti.size, (0, 0, 0, 0)); sa.putalpha(ti.getchannel("A").point(lambda v: v * 150 // 255))
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 0)); sh.alpha_composite(sa, (max(0, x), max(0, y0 + 6)))
     layer.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
-    d.text((x, yy), text, font=fnt, fill=fill)
+    layer.alpha_composite(ti, (max(0, x), max(0, y0)))
     if p < 1: layer.putalpha(layer.getchannel("A").point(lambda v: int(v * p)))
     img.alpha_composite(layer)
 
 def run(*a): subprocess.run(list(a), check=True)
 
 def build_base(spec, d):
-    parts, cuts, t = [], [], 0.0
+    parts, cuts, t, amb = [], [], 0.0, []
     for k, c in enumerate(spec["clips"]):
         out = d / f".seg{k:02d}.mp4"
         if "photo" in c:
@@ -95,9 +142,22 @@ def build_base(spec, d):
                 f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setpts=PTS/{sp},fps={FPS}",
                 "-an", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out))
             dur = (c["to"] - c["from"]) / sp
+        if spec.get("ambient"):
+            a = d / f".amb{k:02d}.wav"; fx = "afade=t=in:d=0.05,afade=t=out:st=%.3f:d=0.08" % max(0, dur - 0.08)
+            src = c if "src" in c else c.get("amb")
+            if src:
+                sp = c.get("speed", 1.0) if "src" in c else 1.0; fr = src["from"]
+                run("ffmpeg", "-v", "error", "-y", "-ss", str(fr), "-t", str(dur * sp + 0.2), "-i", str(d / src["src"]), "-vn", "-af",
+                    f"atempo={sp},apad,atrim=0:{dur:.4f},{fx}", "-ar", "48000", "-ac", "2", str(a))
+            else:
+                run("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{dur:.4f}", str(a))
+            amb.append(a)
         parts.append(out); t += dur; cuts.append(t)
     (d / ".list.txt").write_text("".join(f"file '{p.name}'\n" for p in parts))
     run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(d / ".list.txt"), "-c", "copy", str(d / ".base.mp4"))
+    if amb:
+        (d / ".alist.txt").write_text("".join(f"file '{p.name}'\n" for p in amb))
+        run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(d / ".alist.txt"), str(d / ".ambient.wav"))
     return cuts[:-1]
 
 def main():
@@ -132,13 +192,13 @@ def main():
                 if not (it["at"] - 0.01 <= t < it.get("until", 1e9)): continue
                 u = t - it["at"]
                 if it["type"] == "tag":
-                    bg, fg = (LIME, TEAL) if it.get("style", "lime") == "lime" else (ORANGE, WHITE)
+                    bg, fg = TAGS.get(it.get("style", "lime"), TAGS["orange"])
                     fnt = font("InterDisplay-BlackItalic.otf", it["size"]) if it.get("size") else f_tag
                     label(img, it["text"], fnt, it.get("x", W / 2), it["y"], u, bg + (255,), fg + (255,), rot=it.get("rot", -3),
                           pad=tuple(it.get("pad", (34, 18))))
                 elif it["type"] == "text":
                     n, s = SIZES[it.get("size", "big")]
-                    shadow_text(img, it["text"], font(n, s), it.get("x", W / 2), it["y"], u, fill=LIME if it.get("color") == "lime" else WHITE,
+                    shadow_text(img, it["text"], font(n, s), it.get("x", W / 2), it["y"], u, fill=COLORS.get(it.get("color", "white"), WHITE),
                                 rise=it.get("rise", 60))
                 elif it["type"] == "heart":
                     r = it.get("r", 44) * back(min(1, u / 0.25)) * (1 + 0.06 * math.sin(u * 14))
@@ -165,20 +225,27 @@ def main():
         enc.stdin.write(img.convert("RGB").tobytes())
     enc.stdin.close(); enc.wait(); dec.terminate()
     total = N / FPS; out = d / spec.get("out", "story.mp4")
-    ins = ["-i", str(d / ".video.mp4")]; graph = []; amap = []
+    ins = ["-i", str(d / ".video.mp4")]; graph = []; beds = []; lufs = spec.get("lufs", -14)
+    norm = f"loudnorm=I={lufs}:TP=-1.5:LRA=11"
     if spec.get("voice"):
         ins += ["-i", str(d / spec["voice"])]; ms = int(spec.get("voice_offset", 0.3) * 1000)
         graph.append(f"[1:a]adelay={ms}|{ms},volume=1.6,apad,atrim=0:{total},asplit=2[vo][sc]")
     if spec.get("music"):
-        mi = 2 if spec.get("voice") else 1; ins += ["-i", str(d / spec["music"])]
-        graph.append(f"[{mi}:a]atrim=0:{total},afade=t=out:st={max(0, total - 1.2)}:d=1.2,volume=0.9[mu]")
-    if spec.get("voice") and spec.get("music"):
-        graph += ["[mu][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[duck]",
-                  "[duck][vo]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
+        mi = len(ins) // 2; ins += ["-i", str(d / spec["music"])]
+        graph.append(f"[{mi}:a]apad,atrim=0:{total},afade=t=out:st={max(0, total - 1.2)}:d=1.2,volume={spec.get('music_volume', 0.9)}[mu]"); beds.append("[mu]")
+    if spec.get("ambient"):
+        ai = len(ins) // 2; ins += ["-i", str(d / ".ambient.wav")]
+        graph.append(f"[{ai}:a]apad,atrim=0:{total},afade=t=out:st={max(0, total - 1.2)}:d=1.2,volume={spec['ambient']}[am]"); beds.append("[am]")
+    bed = beds[0] if beds else None
+    if len(beds) == 2:
+        graph.append("[mu][am]amix=inputs=2:duration=first:normalize=0[bed]"); bed = "[bed]"
+    if spec.get("voice") and bed:
+        graph += [f"{bed}[sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[duck]",
+                  f"[duck][vo]amix=inputs=2:duration=first:normalize=0,{norm}[a]"]
     elif spec.get("voice"):
-        graph += ["[vo]anullsink", "[sc]loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
-    elif spec.get("music"):
-        graph += ["[mu]loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
+        graph += ["[vo]anullsink", f"[sc]{norm}[a]"]
+    elif bed:
+        graph += [f"{bed}{norm}[a]"]
     if graph:
         run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(graph), "-map", "0:v", "-map", "[a]",
             "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out))
@@ -186,4 +253,5 @@ def main():
         run("ffmpeg", "-v", "error", "-y", "-i", str(d / ".video.mp4"), "-c", "copy", "-movflags", "+faststart", str(out))
     print(out, f"{total:.2f} s, cuts at", [round(c, 2) for c in cuts])
 
-main()
+if __name__ == "__main__":
+    main()

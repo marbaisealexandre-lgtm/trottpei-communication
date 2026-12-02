@@ -1,0 +1,28 @@
+# Reels de décembre 2026 (montés le 02/12/2026)
+
+Montés avec le skill `story-trottpei` : 9:16, 1080×1920, uniquement les rushes de l'album « claude » (V14, V16, V17, V21, V23, V27, P02-P30).
+Titres en jaune #E3EF26, flash + punch zoom à chaque coupe, écran de fin avec le logo. Pas de voix off.
+Chaque brouillon PlugKit a reçu la vidéo et sa couverture, **texte et date inchangés, toujours en brouillon** : rien n'est publié ni programmé.
+
+| # | Reel | Durée | Son | Brouillons PlugKit | Vidéo | Couverture |
+|---|---|---|---|---|---|---|
+| 1 | Le lever de soleil au Volcan · jeu 3/12, 7 h | 17 s | ambiance (vent, « Tu vas à ton rythme ») + piano doux très bas | `cmx5xzjp807rrr401jvya5bvl` (Insta + TikTok) | [mp4](https://api.plugkit.co/v1/media/file/7ced68a4-c5cd-42a6-8bc7-f1d6341ba128.mp4) | [P24 + « Le lever de soleil au Volcan »](https://api.plugkit.co/v1/media/file/9824a39b-630a-4200-a3e4-52d3da697191.jpg) |
+| 2 | Coulisses : la veille d'une sortie · mar 8/12, 18 h | 12,7 s | musique punchy | `cmx5y05i10883r4019o4e25w5` (Insta + FB), `cmx5y05we088vr4011vhtd3il` (TikTok) | [mp4](https://api.plugkit.co/v1/media/file/38c24073-b449-4fa6-b2f3-fb62dd4d6646.mp4) | [P04 + « La veille d'une sortie 👀 »](https://api.plugkit.co/v1/media/file/ad0b3add-6fc1-4898-91c3-e684165a8a56.jpg) |
+| 3 | Tu sais pas quoi offrir ? · dim 13/12, 9 h | 9,9 s | musique punchy | `cmx5y06pn089fr401i3awl717` (Insta + FB), `cmx5y0737089or401y38yogpk` (TikTok) | [mp4](https://api.plugkit.co/v1/media/file/e67da320-9f78-4c8b-8592-259bd4a9afac.mp4) | [P02 + « Tu sais pas quoi offrir ? 🎁 »](https://api.plugkit.co/v1/media/file/3c17f860-8c17-439c-adc3-2876edd1627e.jpg) |
+| 4 | Saint-Pierre, entre canne et océan · mer 16/12, 7 h | 15,9 s | musique douce (les rushes ont des voix et des prénoms) | `cmx5y0rgb08hpr401q1ehb16n` (Insta + FB) | [mp4](https://api.plugkit.co/v1/media/file/7a6912f9-61c6-4983-b607-6eb5b986c0b7.mp4) | [P22 + « Entre canne et océan 🌴🌊 »](https://api.plugkit.co/v1/media/file/aa8fcfa0-3e7f-4adf-aa56-f92ffdbbad76.jpg) |
+| 5 | Vacances : 3 décors, une matinée · mar 29/12, 18 h | 15,9 s | musique punchy | `cmx5y1e3g08ser401l56v03az` (Insta + FB), `cmx5y1ehy08svr401hzszniw4` (TikTok) | [mp4](https://api.plugkit.co/v1/media/file/065341f5-ce8f-4ec9-903f-1eceec149b9a.mp4) | [V27 + « Vacances · 3 décors, une matinée »](https://api.plugkit.co/v1/media/file/d2d48a8c-ccfa-4e3d-817d-0a87018f2fa0.jpg) |
+
+Couverture TikTok (image de la vidéo avec le titre) : reel 1 à 8 s (« 6 h 45. Plus personne ne parle. »), reel 2 à 2 s, reel 3 à 4 s (« Ta bande de potes ? »), reel 5 à 1 s (« Le Volcan 🌋 »).
+
+## Déroulés
+1. V23 (nuit) « 4 h 30 · Départ de nuit. » → V21 (phares) → P24 « 6 h 45 · Plus personne ne parle. » → P19 (café) → V27 (crête) « 🎁 À gagner pour 2 · post épinglé » → fin.
+2. Version de dépannage : P04 « La veille d'une sortie 👀 » → P03 (logo) → P03 (dessin trottinette) → P30 (rangée) → P30 « Toi, tu n'as plus qu'à rouler 🛴 » → fin.
+3. V21 « Ton père ? » → V14 « Ta chérie ? » → P02 « Ta bande de potes ? » → P30 + P06 « Offre-leur ça. » → P06 « BONS CADEAUX -10 % · jusqu'au 24/12 » → fin. Sert aussi de visuel à la pub de reciblage du 15/12.
+4. P30 « Saint-Pierre · Entre canne et océan 🌴🌊 » → V17 (allée de canne, sourire) → V14 (arrivée dans la canne) → V16 (passerelle, océan) → P22 (la vague) → fin.
+5. V27 « Le Volcan 🌋 » → V16 « Saint-Pierre 🌴 » → P06 en léger zoom « L'Entre-Deux ⛰️ » puis « Tu choisis lequel ? » → fin. L'ancienne vidéo « 3 parcours » de novembre n'est pas reprise.
+
+Les specs de montage sont dans `reels-2026-12/` (à relancer avec `story.py` depuis un dossier de travail qui contient `src/` avec les rushes).
+
+## À faire / en attente
+- Reel 2 : à remonter avec les 4-5 vrais plans de la veille (trottinettes en charge, caisses de casques, chargement de la remorque, écran météo) dès qu'Alex les a filmés.
+- Reel avis clients (mer 9/12) : il faut 3 ou 4 vrais avis Google, copiés mot pour mot.

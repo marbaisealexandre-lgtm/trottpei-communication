@@ -1,0 +1,16 @@
+{"out": "reel2-veille-sortie.mp4",
+ "clips": [
+  {"photo": "src/P04.jpg", "dur": 3.0, "x": 0.62},
+  {"photo": "src/P03.jpg", "dur": 1.8, "x": 0.85},
+  {"photo": "src/P03.jpg", "dur": 1.5, "x": 0.12},
+  {"photo": "src/P30.jpg", "dur": 2.0, "x": 0.1},
+  {"photo": "src/P30.jpg", "dur": 2.8, "x": 0.45}
+ ],
+ "items": [
+  {"type": "text", "text": "La veille", "at": 0.3, "until": 3.0, "y": 440, "size": "big", "color": "yellow"},
+  {"type": "text", "text": "d'une sortie 👀", "at": 0.5, "until": 3.0, "y": 575, "size": "big", "color": "yellow"},
+  {"type": "text", "text": "Toi, tu n'as plus", "at": 8.45, "until": 11.1, "y": 440, "size": "big"},
+  {"type": "text", "text": "qu'à rouler 🛴", "at": 8.75, "until": 11.1, "y": 575, "size": "big", "color": "yellow"}
+ ],
+ "music": "music.mp3",
+ "end_card": {"dur": 1.6}}
