@@ -1,0 +1,227 @@
+{
+ "out": "reel-avis.mp4",
+ "clips": [
+  {
+   "photo": "raw/00.jpg",
+   "dur": 2.8,
+   "x": 0.45
+  },
+  {
+   "photo": "raw/07.jpg",
+   "dur": 4.0,
+   "x": 0.5,
+   "dim": 0.45
+  },
+  {
+   "photo": "raw/01.jpg",
+   "dur": 3.4,
+   "x": 0.45,
+   "dim": 0.45
+  },
+  {
+   "photo": "raw/02.jpg",
+   "dur": 3.6,
+   "x": 0.5,
+   "dim": 0.45
+  },
+  {
+   "photo": "raw/05.jpg",
+   "dur": 2.6,
+   "x": 0.45
+  }
+ ],
+ "items": [
+  {
+   "type": "tag",
+   "text": "AVIS CLIENTS",
+   "at": 0.2,
+   "until": 2.8,
+   "y": 420,
+   "style": "lime"
+  },
+  {
+   "type": "text",
+   "text": "Ils en parlent",
+   "at": 0.4,
+   "until": 2.8,
+   "y": 520,
+   "size": "big"
+  },
+  {
+   "type": "text",
+   "text": "mieux que nous",
+   "at": 0.7,
+   "until": 2.8,
+   "y": 650,
+   "size": "big",
+   "color": "yellow"
+  },
+  {
+   "type": "text",
+   "text": "⭐⭐⭐⭐⭐",
+   "at": 2.8499999999999996,
+   "until": 6.8,
+   "y": 410,
+   "size": 64,
+   "rise": 30
+  },
+  {
+   "type": "text",
+   "text": "« Il est difficile de vous",
+   "at": 2.95,
+   "until": 6.8,
+   "y": 520,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "décrire cette expérience",
+   "at": 3.07,
+   "until": 6.8,
+   "y": 610,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "tellement elle est",
+   "at": 3.19,
+   "until": 6.8,
+   "y": 700,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "unique ! »",
+   "at": 3.31,
+   "until": 6.8,
+   "y": 790,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "tag",
+   "text": "Jérôme « le Belge »",
+   "at": 3.63,
+   "until": 6.8,
+   "y": 1000,
+   "style": "yellow",
+   "size": 54,
+   "rot": -2
+  },
+  {
+   "type": "text",
+   "text": "⭐⭐⭐⭐⭐",
+   "at": 6.85,
+   "until": 10.2,
+   "y": 410,
+   "size": 64,
+   "rise": 30
+  },
+  {
+   "type": "text",
+   "text": "« Notre plus belle",
+   "at": 6.95,
+   "until": 10.2,
+   "y": 520,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "activité sur l'île. »",
+   "at": 7.07,
+   "until": 10.2,
+   "y": 610,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "tag",
+   "text": "Patrick S.",
+   "at": 7.39,
+   "until": 10.2,
+   "y": 820,
+   "style": "yellow",
+   "size": 54,
+   "rot": -2
+  },
+  {
+   "type": "text",
+   "text": "⭐⭐⭐⭐⭐",
+   "at": 10.25,
+   "until": 13.8,
+   "y": 410,
+   "size": 64,
+   "rise": 30
+  },
+  {
+   "type": "text",
+   "text": "« Une expérience géniale",
+   "at": 10.35,
+   "until": 13.8,
+   "y": 520,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "et inoubliable, avec des",
+   "at": 10.47,
+   "until": 13.8,
+   "y": 610,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "paysages magnifiques ! »",
+   "at": 10.59,
+   "until": 13.8,
+   "y": 700,
+   "size": 76,
+   "rise": 40
+  },
+  {
+   "type": "tag",
+   "text": "Nathalie",
+   "at": 10.909999999999998,
+   "until": 13.8,
+   "y": 910,
+   "style": "yellow",
+   "size": 54,
+   "rot": -2
+  },
+  {
+   "type": "tag",
+   "text": "247 AVIS · 5/5",
+   "at": 13.9,
+   "until": 16.4,
+   "y": 420,
+   "style": "yellow"
+  },
+  {
+   "type": "text",
+   "text": "Merci à vous",
+   "at": 14.1,
+   "until": 16.4,
+   "y": 540,
+   "size": "big"
+  },
+  {
+   "type": "heart",
+   "at": 14.5,
+   "until": 16.4,
+   "y": 790,
+   "x": 540,
+   "r": 50
+  }
+ ],
+ "music": "music.mp3",
+ "lufs": -14,
+ "end_card": {
+  "dur": 1.6
+ }
+}

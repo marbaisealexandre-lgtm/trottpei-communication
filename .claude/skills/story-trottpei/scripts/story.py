@@ -15,7 +15,7 @@ spec.json
   ],
   "items": [                                   # times in seconds of the FINAL video; each item shows from "at" to "until"
     {"type": "tag",   "text": "AUJOURD'HUI", "at": 0.3, "until": 2.2, "y": 430, "style": "lime"},     # style lime|orange|yellow, size 52, rot -3
-    {"type": "text",  "text": "on a accueilli…", "at": 0.8, "until": 2.2, "y": 520, "size": "big"},  # size big|mid|huge, color white|lime|yellow
+    {"type": "text",  "text": "on a accueilli…", "at": 0.8, "until": 2.2, "y": 520, "size": "big"},  # size big|mid|huge|top or pixels (60), color white|lime|yellow, "font": "Inter-ExtraBold.otf" (optional)
     {"type": "heart", "at": 2.5, "until": 3.5, "y": 588, "after": "d'Auteuil"}                          # or "x": 540; "r": 44
   ],
   "voice": "voice.mp3", "voice_offset": 0.3,   # optional
@@ -81,6 +81,13 @@ def text_img(text, fnt, fill):
     return tile, top
 SIZES = {"big": ("InterDisplay-BlackItalic.otf", 112), "mid": ("InterDisplay-BlackItalic.otf", 84),
          "huge": ("InterDisplay-BlackItalic.otf", 150), "top": ("InterDisplay-BlackItalic.otf", 130)}
+
+def text_font(it):
+    """Font of a text item: "size" is big|mid|huge|top or a number of pixels (e.g. 60 for a long quote);
+    "font" optionally names another file of assets/fonts (e.g. "Inter-ExtraBold.otf", upright)."""
+    sz = it.get("size", "big")
+    n, s = SIZES[sz] if isinstance(sz, str) else ("InterDisplay-BlackItalic.otf", int(sz))
+    return it.get("font", n), s
 
 def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
 def back(t, s=1.7): t = max(0, min(1, t)) - 1; return t * t * ((s + 1) * t + s) + 1
@@ -200,14 +207,14 @@ def main():
                     label(img, it["text"], fnt, it.get("x", W / 2), it["y"], u, bg + (255,), fg + (255,), rot=it.get("rot", -3),
                           pad=tuple(it.get("pad", (34, 18))))
                 elif it["type"] == "text":
-                    n, s = SIZES[it.get("size", "big")]
+                    n, s = text_font(it)
                     shadow_text(img, it["text"], font(n, s), it.get("x", W / 2), it["y"], u, fill=COLORS.get(it.get("color", "white"), WHITE),
                                 rise=it.get("rise", 60))
                 elif it["type"] == "heart":
                     r = it.get("r", 44) * back(min(1, u / 0.25)) * (1 + 0.06 * math.sin(u * 14))
                     x = it.get("x", W / 2)
                     if "after" in it:
-                        n, s = SIZES[it.get("size", "big")]; bb = font(n, s).getbbox(it["after"]); x = W / 2 + (bb[2] - bb[0]) / 2 + 80
+                        n, s = text_font(it); bb = font(n, s).getbbox(it["after"]); x = W / 2 + (bb[2] - bb[0]) / 2 + 80
                     heart(ImageDraw.Draw(img), x, it["y"], r, GREEN + (255,))
             for c in CUTF:
                 if 0 <= i - c < 3:
