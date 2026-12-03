@@ -48,6 +48,9 @@ Ce fichier passe avant tout le reste, avec `preferences.md`.
 - [ ] Créée en pause. Budget en unités de la devise du compte (2000 = 20,00 €).
 - [ ] Le total du mois (toutes campagnes, y compris celles déjà actives) reste sous 600 € (tout compris) sauf accord d'Alex. Le dire chiffres à l'appui.
 - [ ] Pas de pub sponsorisant un jeu concours.
+
+**TikTok**
+- [ ] Aucune mention de jeu concours sur TikTok : ni légende, ni texte à l'écran, ni renvoi vers le jeu sur Insta (vidéo du jeu de Noël supprimée par TikTok le 30/11). Si la vidéo est partagée avec Instagram, prévoir une version TikTok sans le passage du jeu.
 - [ ] Un indicateur de décision fixé avant le lancement (ex. coût par bon vendu), et un lien par version pour un test A/B.
 
 **Publication**

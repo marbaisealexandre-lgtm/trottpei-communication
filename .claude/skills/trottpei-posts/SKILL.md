@@ -10,7 +10,7 @@ description: "Write ready-to-publish TROTT'PÉI social posts (Instagram, Faceboo
 3. Write one version per network, adapted (never the same text pasted everywhere):
    - **Instagram**: hook in the first line (< 125 characters, visible before "plus"), 3-6 short lines, 2-4 emojis, one call to action, 4 brand hashtags + 3-6 topic hashtags.
    - **Facebook**: same story, slightly more descriptive, fewer hashtags (4-5).
-   - **TikTok**: on-screen text hook (≤ 7 words) + short caption + 3-5 hashtags.
+   - **TikTok**: on-screen text hook (≤ 7 words) + short caption + 3-5 hashtags. Never mention a contest (jeu concours) on TikTok, not even a redirect to Instagram: the Christmas 2026 contest video was removed by TikTok. If the Instagram version talks about the contest, write the TikTok version without it and ask for a video cut without the contest card.
    - **LinkedIn**: storytelling for decision makers (what the team lived, what it changed), line breaks, 0-2 emojis, 3 hashtags, CTA towards a quote. Say whether it is for the company page or Alexandre's profile (first person).
    - **Google Business**: 1-3 sentences + button (Réserver / En savoir plus).
    - **Carousel**: slide by slide text (title ≤ 6 words per slide), 5-8 slides, last slide = CTA.

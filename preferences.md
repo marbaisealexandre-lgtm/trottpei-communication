@@ -19,6 +19,7 @@ Ce fichier passe avant tout le reste. Une ligne par préférence, dans ses mots.
 - Ne pas parler d'Étang-Salé (ni du Maïdo et de Saint-Joseph) tant que ce n'est pas commercialisé.
 - Tous les bons cadeaux sont valables 12 mois.
 - Budget pub : 600 € maximum par mois, toutes campagnes comprises, tous les mois.
+- TikTok : jamais de vidéo de jeu concours (celle du jeu de Noël a été signalée et supprimée par TikTok le 30/11 pour non-respect des Règles de la communauté). Le jeu reste sur Instagram et Facebook ; sur TikTok, on publie la vidéo sans parler du jeu (ni dans la légende, ni à l'écran, ni « le jeu est sur notre Insta »).
 
 ## Vidéos (stories et vidéos souvenirs)
 - Voix : Grégory (ElevenLabs), énergique et chaleureuse.
