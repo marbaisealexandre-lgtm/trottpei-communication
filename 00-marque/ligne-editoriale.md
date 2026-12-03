@@ -59,6 +59,7 @@ Détail de chaque cible dans `personas.md`.
 - **Hashtags** toujours : `#TrottPei #LaReunion #974 #TrottinetteElectrique`, plus 3 à 6 hashtags liés au sujet (`#TeamBuilding974`, `#VolcanReunion`, `#EVJF974`…).
 - **Ne jamais taguer un compte** dont Alex n'a pas donné le nom exact.
 - **Remercier la Saga du Rhum** quand le départ se fait depuis son parking.
+  Comptes officiels (donnés par Alex le 03/12/2026) : Instagram **@lasagadurhum** ; Facebook, page **« La Saga du Rhum Officiel »**.
 - Chaque post a **un seul objectif** : faire rêver, rassurer, ou faire réserver. Un seul appel à l'action.
 - **Appels à l'action** selon la cible : touristes et locaux → « Réserve sur trott-pei.com » ; entreprises et EVG/EVJF → « Écris-nous pour un devis » ou « Envoie-nous un message ».
 - Les visuels suivent `charte-graphique.md`. Le ton suit `ton-de-voix.md`.
