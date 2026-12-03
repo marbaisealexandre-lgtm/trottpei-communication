@@ -145,7 +145,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 >
 > Un bon cadeau TROTT'PÉI, valable 12 mois, -10 % jusqu'au 24/12. Lien en bio, on s'occupe du reste.
 >
-> #TrottPei #LaReunion #974 #IdeeCadeau974 #CadeauNoel
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #IdeeCadeau974 #CadeauNoel
 
 ---
 
@@ -156,7 +156,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 >
 > Ça se passe sur notre post épinglé, tirage dimanche 20 décembre en direct. Bonne chance à tous 🍀
 >
-> #TrottPei #LaReunion #974 #JeuConcours974
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #JeuConcours974
 
 ---
 
@@ -165,17 +165,17 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 **Visuel** : une photo d'Alex en tee-shirt jaune devant le camion floqué.
 
 **Profil d'Alex**
-> Il y a deux ans, j'étais chef des ventes chez Citroën à Dijon. Aujourd'hui, je réveille des groupes à 3 h du matin pour leur montrer le lever du soleil sur le Volcan.
+> Avant La Réunion, j'étais chef des ventes de véhicules neufs chez Citroën à Dijon. Aujourd'hui, je réveille des groupes en pleine nuit pour leur montrer le lever du soleil sur le Volcan.
 >
-> 2026, c'était la première vraie année de TROTT'PÉI. On a passé le cap des 200 avis Google 5 étoiles fin octobre, on est passés dans Les Bons Plans d'Antenne Réunion, et des équipes comme celles de PAPREC, Orange, Air Austral ou Vinci sont venues rouler avec nous.
+> Ce que je retiens de 2026 : le cap des 200 avis Google 5 étoiles passé fin octobre (on en est à 230), et des équipes comme celles de PAPREC, Orange, Air Austral, Vinci ou Édifice Ingénierie qui nous ont fait confiance.
 >
-> Ce que je retiens : les gens ne se souviennent pas de la trottinette. Ils se souviennent du moment où le soleil est sorti, du fou rire dans la descente, de la photo de groupe.
+> Et surtout ça : les gens ne se souviennent pas de la trottinette. Ils se souviennent du moment où le soleil est sorti, du fou rire dans la descente, de la photo de groupe.
 >
-> Merci à tous ceux qui nous ont fait confiance, à nos partenaires, la Saga du Rhum, le gîte du Volcan, et à mes encadrants. 2027 arrive, et on a des idées 😉
+> Merci à tous ceux qui ont roulé avec nous, à nos partenaires, la Saga du Rhum et le gîte du Volcan, et à mes encadrants. 2027 arrive, et on a des idées 😉
 >
-> #Entrepreneuriat #LaReunion #TeamBuilding #TrottPei
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #Entrepreneuriat #TeamBuilding
 
-> ⚠️ À vérifier : « il y a deux ans » (adapte selon la date de ton arrivée à La Réunion).
+> Corrigé le 1/12 : plus de « il y a deux ans » ni de « première vraie année » (TROTT'PÉI existe depuis janvier 2025).
 
 ---
 
@@ -188,7 +188,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 
 **Story en direct** : Alex face caméra, le tirage sur l'outil aléatoire (l'écran filmé), l'annonce du pseudo du gagnant.
 
-**Post Instagram / Facebook** (après le tirage)
+**Post Instagram / Facebook** (une fois que le gagnant a accepté d'être cité, article 9 du règlement)
 > 🎉 Et le gagnant est… @[pseudo du gagnant] !
 >
 > Bravo, on te contacte en message privé depuis ce compte. On ne te demandera jamais de coordonnées bancaires : méfie-toi des faux comptes.
@@ -197,7 +197,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 >
 > Pas gagné cette fois ? Nos bons cadeaux sont à -10 % jusqu'au 24 décembre. Le lever de soleil, tu peux aussi l'offrir 😉
 >
-> #TrottPei #LaReunion #974 #JeuConcours974
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #JeuConcours974
 
 ---
 
@@ -210,7 +210,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 >
 > -10 % jusqu'au 24 décembre · Bon valable 12 mois
 >
-> #TrottPei #LaReunion #974 #IdeeCadeau974 #CadeauDeDerniereMinute
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #IdeeCadeau974 #CadeauDeDerniereMinute
 
 > ⚠️ Promesse à tenir : envoyer le bon le jour même de l'achat (`process-bon-cadeau.md`).
 
@@ -220,9 +220,9 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 
 **Story + post**
 > 🎄 Dernier jour pour les bons cadeaux à -10 % !
-> Commande avant ce soir minuit, en 1 clic (lien en bio), et ton bon arrive avant le réveillon. Ou appelle le 0693 05 66 05.
+> Commande avant midi, en 1 clic (lien en bio), et ton bon arrive avant le réveillon. L'offre reste valable jusqu'à minuit. Tu préfères appeler ? 0693 05 66 05.
 >
-> #TrottPei #LaReunion #974 #CadeauNoel
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #CadeauNoel
 
 ---
 
@@ -237,4 +237,4 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 >
 > L'équipe TROTT'PÉI 💚
 >
-> #TrottPei #LaReunion #974 #JoyeuxNoel
+> #TrottPei #LaReunion #974 #TrottinetteElectrique #JoyeuxNoel
