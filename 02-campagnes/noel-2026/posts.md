@@ -38,9 +38,7 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 >
 > #TrottPei #LaReunion #974 #JeuConcours974
 
-**TikTok** (même vidéo)
-> Texte à l'écran : « 3 h du mat' pour ça ? Oui. »
-> Légende : On fait gagner 2 places pour ce lever de soleil 🌋 Le jeu se passe sur notre Insta @trott_pei #TrottPei #LaReunion #974 #VolcanReunion
+**TikTok** : ~~publiée le 30/11~~ **supprimée par TikTok** (Règles de la communauté, décision automatique). Plus de jeu concours sur TikTok : voir `preferences.md`.
 
 ---
 
@@ -56,6 +54,10 @@ Hashtags de base, toujours présents : `#TrottPei #LaReunion #974 #TrottinetteEl
 > 🎁 Et tu peux le gagner pour 2 : le jeu est sur notre post épinglé.
 >
 > #TrottPei #LaReunion #974 #TrottinetteElectrique #LeverDeSoleil #VolcanReunion #PlaineDesSables
+
+**TikTok** (sans le jeu, version courte sans la carte « À gagner pour 2 »)
+> Texte à l'écran : « 4 h 30 du mat' pour ça ? Oui. »
+> Légende : Le Volcan au lever du soleil, sans 3 h de marche dans le noir 🌋 #TrottPei #LaReunion #974 #TrottinetteElectrique #VolcanReunion
 
 > ⚠️ L'heure (5 h 47) est un exemple : mets celle de la vidéo que tu choisis.
 

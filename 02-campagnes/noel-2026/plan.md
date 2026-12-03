@@ -9,7 +9,7 @@ Les horaires sont ceux de La Réunion. Les textes sont dans `posts.md` (n° entr
 | **Lun 30/11** | Photos | — | Choisir les vraies photos et vidéos pour les maquettes (bon cadeau, carrousel, jeu) | À faire |
 | **Mar 1/12, 18 h** | Instagram + Facebook | Reel + post | **[1] Lancement du jeu concours** | À valider |
 | Mar 1/12 | Pubs | — | Lancement de la pub bons cadeaux (test A/B) | À valider |
-| **Jeu 3/12, 7 h** | Instagram + TikTok | Reel | **[2] Le lever de soleil au Volcan** (rappel du jeu en story) | À valider |
+| **Jeu 3/12, 7 h** | Instagram + TikTok | Reel | **[2] Le lever de soleil au Volcan** (rappel du jeu en story ; version TikTok sans le jeu) | À valider |
 | **Sam 5/12, 9 h** | Instagram + Facebook + Google Business | Carrousel | **[3] Les bons cadeaux de Noël** | À valider |
 | **Lun 7/12, 7 h 30** | LinkedIn (profil d'Alex + page) | Post texte + photo | **[4] Cadeaux de fin d'année pour les équipes et les CSE** | À valider |
 | **Mer 9/12, 18 h** | Instagram + Facebook | Reel avis clients | **[5] « Ils en parlent mieux que nous »** | À valider |
