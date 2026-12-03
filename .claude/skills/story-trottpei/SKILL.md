@@ -48,6 +48,9 @@ If the story is missing, ask for it in one line. Never invent facts (numbers, na
    (ffmpeg -ss), save it as `cover.jpg`, upload it with `create_media_upload`, pass it as `mediaItems[].thumbnail`
    (Instagram/Facebook reel) and `coverTimestampMs` of that frame (TikTok and reel).
    Show him the cover with the video link before publishing.
+   `scripts/cover.py <photo|video> cover.jpg "Ligne 1|Ligne 2" [--t sec] [--x 0.5] [--y 400] [--tag "…"] [--size big|mid|huge]`
+   draws the headline on a photo or a frame of the video in the house style (yellow #E3EF26 by default), keeps it in the
+   centre band visible in the profile grid (y 260-1680), and also writes `cover-4x5.jpg` (480x600) for the cockpit card.
 
 ## House style (encoded in story.py: change it there, never per video)
 - Fonts: Inter Display Black Italic (big text), Inter Display Black (tags), Inter ExtraBold (end card). In `assets/fonts`.
@@ -55,6 +58,10 @@ If the story is missing, ask for it in one line. Never invent facts (numbers, na
 - Motion: tags pop with overshoot and a slight tilt; text rises in; punch zoom 1.12→1 and a 3-frame white flash on
   every cut; hearts beat; end card wipes up in teal, logo pops, "Explorez La Réunion autrement" + "trott-pei.com".
 - Sound: Grégory (ElevenLabs id ctilxqiD5xHFsAqEwjvS, eleven_v3), music ducked under the voice, loudness -14 LUFS.
+- Options in a spec: tag style / text colour `yellow` (#E3EF26, signature colour), emoji in any text (Noto Color Emoji),
+  `"ambient": 1.0` to keep the clips' own sound (a photo borrows some with `"amb": {"src", "from"}`), `"music_volume"`,
+  `"lufs"`. Before keeping ambient sound, transcribe it (ElevenLabs speech-to-text) and skip clips where clients talk
+  or say names.
 
 ## When he asks for a change
 Ask yourself: this video only, or from now on? ("à partir de maintenant", "toujours", "jamais" = from now on.)

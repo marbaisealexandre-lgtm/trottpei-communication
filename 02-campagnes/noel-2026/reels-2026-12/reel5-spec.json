@@ -1,0 +1,15 @@
+{"out": "reel5-trois-decors.mp4",
+ "clips": [
+  {"src": "src/V27.mp4", "from": 0.0, "to": 6.0, "speed": 1.3},
+  {"src": "src/V16.mp4", "from": 24.0, "to": 30.5, "speed": 1.4},
+  {"photo": "src/P06.jpg", "dur": 5.0, "x": 0.5, "zoom": 0.0012}
+ ],
+ "items": [
+  {"type": "text", "text": "Le Volcan 🌋", "at": 0.3, "until": 4.6, "y": 470, "size": "big", "color": "yellow"},
+  {"type": "text", "text": "Saint-Pierre 🌴", "at": 4.7, "until": 9.25, "y": 470, "size": "big", "color": "yellow"},
+  {"type": "text", "text": "L'Entre-Deux ⛰️", "at": 9.35, "until": 11.9, "y": 470, "size": "big", "color": "yellow"},
+  {"type": "text", "text": "Tu choisis", "at": 12.0, "until": 14.26, "y": 440, "size": "big"},
+  {"type": "text", "text": "lequel ?", "at": 12.2, "until": 14.26, "y": 575, "size": "big", "color": "yellow"}
+ ],
+ "music": "music.mp3",
+ "end_card": {"dur": 1.6}}
