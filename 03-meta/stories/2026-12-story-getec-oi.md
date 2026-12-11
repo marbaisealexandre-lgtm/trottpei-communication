@@ -40,3 +40,9 @@ Collab Instagram : inviter @reunion_mountain_bike (confirmé par Alex). Pas de c
 ✔ Textes entre y 380 et 900 (zones Instagram libres)
 ⚠ La pause au gîte est illustrée par un arrêt du groupe sur la route (pas d'image du gîte dans l'album)
 ⚠ Story ou reel : à demander. Pour un reel, choisir une miniature avec le gros titre.
+
+## Publication
+- Go d'Alex le 11/12/2026, accord de GETEC pour le post public confirmé par Alex.
+- Programmé le 11/12/2026 à 19 h (heure Réunion) via PlugKit :
+  - Reel Instagram (aussi dans le fil) + Facebook, couverture choisie, collab @reunion_mountain_bike (post cmxj3c9av0a81ph01tm4qj6ik).
+  - TikTok public, couverture à 2,1 s (post cmxj3ccqu0a9fph01yd329j61).

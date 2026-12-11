@@ -11,6 +11,7 @@ Alex a l'autorisation de ces entreprises pour utiliser leur nom et leur logo dan
 - Apprentis d'Auteuil
 - Destination Sud Réunion
 - Connections Réunion (partenaire événementiel)
+- GETEC Océan Indien (journée de fin d'année, déc. 2026)
 
 **Pour un témoignage cité mot pour mot** (une phrase, une vidéo), il faut le texte réel et l'accord de la personne. On ne réécrit pas ce qu'un client a dit.
 
