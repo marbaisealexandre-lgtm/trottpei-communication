@@ -46,3 +46,4 @@ Collab Instagram : inviter @reunion_mountain_bike (confirmé par Alex). Pas de c
 - Programmé le 11/12/2026 à 19 h (heure Réunion) via PlugKit :
   - Reel Instagram (aussi dans le fil) + Facebook, couverture choisie, collab @reunion_mountain_bike (post cmxj3c9av0a81ph01tm4qj6ik).
   - TikTok public, couverture à 2,1 s (post cmxj3ccqu0a9fph01yd329j61).
+  - Reel d'essai Instagram (montré seulement aux non-abonnés), demandé par Alex, programmé à 19 h 30, sans collab, partage aux abonnés manuel (post cmxj3sbff0es0ph01rdu2vlup).
