@@ -124,13 +124,13 @@
   {
    "src": "px/35.mp4",
    "from": 4.5,
-   "to": 6.9,
+   "to": 6.08,
    "speed": 1.5
   },
   {
    "src": "seg/final_group.mp4",
    "from": 0.0,
-   "to": 1.8,
+   "to": 2.35,
    "speed": 1.0
   },
   {
@@ -495,14 +495,14 @@
    "type": "tag",
    "text": "MERCI",
    "at": 33.9,
-   "until": 35.4,
+   "until": 34.84,
    "y": 430
   },
   {
    "type": "image",
    "src": "seg/getec_card.png",
    "at": 34.2,
-   "until": 35.4,
+   "until": 34.84,
    "y": 620,
    "w": 560,
    "rot": 3
@@ -510,41 +510,42 @@
   {
    "type": "heart",
    "at": 34.5,
-   "until": 35.4,
+   "until": 34.84,
    "y": 850,
    "r": 46
   },
   {
-   "type": "text",
-   "text": "c'était",
-   "at": 35.4,
-   "until": 99,
-   "y": 380,
-   "size": "mid"
-  },
-  {
-   "type": "text",
-   "text": "vraiment",
-   "at": 35.45,
+   "type": "tag",
+   "text": "JOYEUSES FÊTES !",
+   "at": 34.87,
    "until": 99,
    "y": 470,
+   "size": 96,
+   "rot": -4,
+   "pad": [
+    44,
+    20
+   ]
+  },
+  {
+   "type": "text",
+   "text": "la team Getec",
+   "at": 35.45,
+   "until": 99,
+   "y": 575,
    "size": "mid"
   },
   {
-   "type": "tag",
-   "text": "TOP !",
-   "at": 35.76,
+   "type": "heart",
+   "at": 35.8,
    "until": 99,
-   "y": 640,
-   "size": 130,
-   "rot": -5,
-   "pad": [
-    50,
-    20
-   ]
+   "y": 620,
+   "r": 40,
+   "after": "la team Getec",
+   "size": "mid"
   }
  ],
- "voice": "voice_gap.mp3",
+ "voice": "voice_gap2.mp3",
  "voice_offset": 0.3,
  "music": "music.mp3",
  "end_card": {

@@ -1,13 +1,14 @@
 # Story · Journée de fin d'année GETEC Océan Indien (11/12/2026)
 
 - **Format** : 9:16, 40 s (plus longue que d'habitude, à la demande d'Alex : plus d'images et de drone).
-- **Vidéo** : https://api.plugkit.co/v1/media/file/daf83b60-a044-421b-b390-9d64205ee43f.mp4 (PlugKit, mediaId `cmxj0xka9076gr2012xjk5ha5`)
+- **Vidéo** : https://api.plugkit.co/v1/media/file/bdb47417-8030-4883-893c-5ece9438234d.mp4 (PlugKit, mediaId `cmxj1oqat0h2er201j8c67pyc`, v2 avec la fin « Joyeuses fêtes »)
 - **Album** : https://photos.app.goo.gl/vcJnrdfW3YhduB327 (les médias restent dans Google Photos)
 - **Logos** : GETEC Océan Indien (getec-oi.com) et Réunion Mountain Bike (reunionmountainbike.com), autorisations données par Alex.
+- **Fin** : « Joyeuses fêtes, la team Gétec ! » au lieu de « c'était vraiment top » (choix d'Alex, option 3).
 - **Statut** : à valider par Alex. Story ou reel : à demander avant publication.
 
 ## Voix off (Grégory, ElevenLabs)
-Aujourd'hui, journée de fin d'année avec Gétec Océan Indien ! Sept heures au Pas des Sables : on installe le petit-déj, croissants, thé, café… et on vérifie la météo sur notre nouvelle page. Chut, c'est un teaser ! Quinze trottinettes, des VTT avec Réunion Mountain Bike, vingt-six collègues et trois encadrants. Briefing sécurité, et c'est parti ! On traverse la Plaine des Sables jusqu'à la piste de Foc-Foc. *(3,6 s de panorama drone, musique seule)* Chacun son rythme, tout le monde s'encourage ! Pause au gîte du Volcan, retour au camion pour l'apéro, et direction le resto. Merci à vous, c'était vraiment top !
+Aujourd'hui, journée de fin d'année avec Gétec Océan Indien ! Sept heures au Pas des Sables : on installe le petit-déj, croissants, thé, café… et on vérifie la météo sur notre nouvelle page. Chut, c'est un teaser ! Quinze trottinettes, des VTT avec Réunion Mountain Bike, vingt-six collègues et trois encadrants. Briefing sécurité, et c'est parti ! On traverse la Plaine des Sables jusqu'à la piste de Foc-Foc. *(3,6 s de panorama drone, musique seule)* Chacun son rythme, tout le monde s'encourage ! Pause au gîte du Volcan, retour au camion pour l'apéro, et direction le resto. Merci à vous, et joyeuses fêtes, la team Gétec !
 
 ## Déroulé
 1. Drone sur le groupe + « AUJOURD'HUI journée de fin d'année » → logo GETEC.
@@ -17,7 +18,7 @@ Aujourd'hui, journée de fin d'année avec Gétec Océan Indien ! Sept heures au
 5. Briefing sécurité, départ, traversée de la Plaine des Sables.
 6. Triple panorama drone (coulée, rempart, volcan), musique seule.
 7. Chacun son rythme, s'encourage, pause gîte, apéro au camion (drone), resto.
-8. MERCI + logo GETEC sur le cercle vu du drone, photo de groupe bras levés, « c'était vraiment TOP ! », écran de fin.
+8. MERCI + logo GETEC sur le cercle vu du drone, photo de groupe bras levés, « JOYEUSES FÊTES ! la team Getec 💚 », écran de fin.
 
 ## Légende si reel (Instagram / Facebook / TikTok)
 Journée de fin d'année au Volcan avec l'équipe de GETEC Océan Indien 🌋
