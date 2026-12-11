@@ -26,10 +26,12 @@ Journée de fin d'année au Volcan avec l'équipe de GETEC Océan Indien 🌋
 7 h au Pas des Sables : petit-déj, croissants, thé, café… et un coup d'œil à la météo sur notre future page (chut 🤫).
 26 collègues, 15 trottinettes, des VTT avec Réunion Mountain Bike et 3 encadrants. Plaine des Sables, piste de Foc-Foc, pause au gîte du Volcan, apéro au camion et direction le resto.
 
-Merci GETEC pour la confiance, et merci à Réunion Mountain Bike 💚
+Merci GETEC pour la confiance, et merci à @reunion_mountain_bike 💚
 Ta journée d'équipe, on la construit sur mesure : écris-nous.
 
 #TrottPei #LaReunion #974 #TrottinetteElectrique #TeamBuilding #PitonDeLaFournaise #VTT #SortieEntreprise
+
+Collab Instagram : inviter @reunion_mountain_bike (confirmé par Alex). Pas de compte Instagram GETEC : pas de tag.
 
 ## Vérification
 ✔ Tutoiement, ton naturel, pas de téléachat
