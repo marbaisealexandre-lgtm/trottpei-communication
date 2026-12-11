@@ -1,0 +1,553 @@
+{
+ "out": "story-getec-oi.mp4",
+ "clips": [
+  {
+   "src": "px/32.mp4",
+   "from": 3.0,
+   "to": 5.3,
+   "speed": 1.0
+  },
+  {
+   "src": "px/32.mp4",
+   "from": 7.5,
+   "to": 9.4,
+   "speed": 1.0
+  },
+  {
+   "src": "px/02.mp4",
+   "from": 0.0,
+   "to": 2.31,
+   "speed": 1.4
+  },
+  {
+   "src": "px/09.mp4",
+   "from": 1.0,
+   "to": 2.26,
+   "speed": 1.4
+  },
+  {
+   "src": "px/11.mp4",
+   "from": 5.3,
+   "to": 7.68,
+   "speed": 1.4
+  },
+  {
+   "src": "seg/meteo.mp4",
+   "from": 0.0,
+   "to": 0.85,
+   "speed": 1.0
+  },
+  {
+   "src": "seg/meteo.mp4",
+   "from": 0.85,
+   "to": 2.85,
+   "speed": 1.0
+  },
+  {
+   "src": "seg/meteo.mp4",
+   "from": 2.85,
+   "to": 4.5,
+   "speed": 1.0
+  },
+  {
+   "src": "px/09.mp4",
+   "from": 13.8,
+   "to": 15.55,
+   "speed": 1.4
+  },
+  {
+   "src": "px/09.mp4",
+   "from": 20.5,
+   "to": 22.95,
+   "speed": 1.4
+  },
+  {
+   "src": "seg/tri_group.mp4",
+   "from": 0.0,
+   "to": 2.05,
+   "speed": 1.0
+  },
+  {
+   "src": "px/14.mp4",
+   "from": 0.0,
+   "to": 1.82,
+   "speed": 1.4
+  },
+  {
+   "src": "px/30.mp4",
+   "from": 0.3,
+   "to": 1.77,
+   "speed": 1.4
+  },
+  {
+   "src": "px/37.mp4",
+   "from": 2.0,
+   "to": 6.2,
+   "speed": 1.5
+  },
+  {
+   "src": "seg/tri_pano.mp4",
+   "from": 0.0,
+   "to": 3.6,
+   "speed": 1.0
+  },
+  {
+   "src": "px/31.mp4",
+   "from": 60.0,
+   "to": 61.8,
+   "speed": 1.5
+  },
+  {
+   "src": "px/31.mp4",
+   "from": 96.0,
+   "to": 98.17,
+   "speed": 1.5
+  },
+  {
+   "src": "px/25.mp4",
+   "from": 0.0,
+   "to": 1.75,
+   "speed": 1.4
+  },
+  {
+   "src": "px/40.mp4",
+   "from": 64.0,
+   "to": 66.32,
+   "speed": 1.5
+  },
+  {
+   "src": "px/40.mp4",
+   "from": 20.0,
+   "to": 22.4,
+   "speed": 1.5
+  },
+  {
+   "src": "px/35.mp4",
+   "from": 4.5,
+   "to": 6.9,
+   "speed": 1.5
+  },
+  {
+   "src": "seg/final_group.mp4",
+   "from": 0.0,
+   "to": 1.8,
+   "speed": 1.0
+  },
+  {
+   "src": "px/36.mp4",
+   "from": 7.8,
+   "to": 9.9,
+   "speed": 1.5
+  }
+ ],
+ "items": [
+  {
+   "type": "tag",
+   "text": "AUJOURD'HUI",
+   "at": 0.3,
+   "until": 2.3,
+   "y": 430
+  },
+  {
+   "type": "text",
+   "text": "journée de",
+   "at": 1.15,
+   "until": 2.3,
+   "y": 525,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "fin d'année !",
+   "at": 1.5,
+   "until": 2.3,
+   "y": 630,
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "avec",
+   "at": 2.3,
+   "until": 4.2,
+   "y": 410,
+   "size": "mid"
+  },
+  {
+   "type": "image",
+   "src": "seg/getec_card.png",
+   "at": 2.34,
+   "until": 4.2,
+   "y": 690,
+   "w": 600,
+   "rot": -3
+  },
+  {
+   "type": "tag",
+   "text": "7 H",
+   "at": 4.24,
+   "until": 5.85,
+   "y": 430,
+   "size": 110,
+   "pad": [
+    40,
+    18
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Pas des Sables",
+   "at": 4.6,
+   "until": 5.85,
+   "y": 570
+  },
+  {
+   "type": "image",
+   "src": "seg/pola_08.png",
+   "at": 4.95,
+   "until": 5.85,
+   "x": 760,
+   "y": 1120,
+   "w": 420,
+   "rot": 0
+  },
+  {
+   "type": "text",
+   "text": "petit-déj",
+   "at": 5.98,
+   "until": 6.75,
+   "y": 470,
+   "size": "huge",
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "croissants",
+   "at": 6.78,
+   "until": 8.45,
+   "y": 420
+  },
+  {
+   "type": "text",
+   "text": "thé",
+   "at": 7.54,
+   "until": 8.45,
+   "y": 540
+  },
+  {
+   "type": "text",
+   "text": "café",
+   "at": 7.9,
+   "until": 8.45,
+   "y": 660,
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "on vérifie",
+   "at": 8.6,
+   "until": 11.3,
+   "y": 380,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "la météo",
+   "at": 9.34,
+   "until": 11.3,
+   "y": 460,
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "sur notre nouvelle page",
+   "at": 10.2,
+   "until": 11.3,
+   "y": 575,
+   "size": "mid"
+  },
+  {
+   "type": "tag",
+   "text": "CHUT… C'EST UN TEASER",
+   "at": 11.36,
+   "until": 12.95,
+   "y": 470,
+   "style": "orange",
+   "rot": -4,
+   "pad": [
+    40,
+    24
+   ]
+  },
+  {
+   "type": "text",
+   "text": "bientôt en ligne",
+   "at": 11.9,
+   "until": 12.95,
+   "y": 560,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "15",
+   "at": 13.22,
+   "until": 14.2,
+   "y": 430,
+   "size": "huge",
+   "color": "lime",
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "trottinettes",
+   "at": 13.42,
+   "until": 14.2,
+   "y": 590
+  },
+  {
+   "type": "text",
+   "text": "+ des VTT avec",
+   "at": 14.24,
+   "until": 15.95,
+   "y": 410,
+   "size": "mid"
+  },
+  {
+   "type": "image",
+   "src": "seg/rmb.png",
+   "at": 14.86,
+   "until": 15.95,
+   "y": 660,
+   "w": 300,
+   "rot": 3
+  },
+  {
+   "type": "text",
+   "text": "Réunion Mountain Bike",
+   "at": 15.0,
+   "until": 15.95,
+   "y": 875,
+   "size": "mid",
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "26",
+   "at": 16.04,
+   "until": 18.0,
+   "y": 400,
+   "size": "huge",
+   "color": "lime",
+   "rise": 40
+  },
+  {
+   "type": "text",
+   "text": "collègues",
+   "at": 16.42,
+   "until": 18.0,
+   "y": 560
+  },
+  {
+   "type": "tag",
+   "text": "+ 3 ENCADRANTS",
+   "at": 17.04,
+   "until": 18.0,
+   "y": 790
+  },
+  {
+   "type": "text",
+   "text": "briefing",
+   "at": 18.16,
+   "until": 19.3,
+   "y": 420
+  },
+  {
+   "type": "tag",
+   "text": "SÉCURITÉ",
+   "at": 18.54,
+   "until": 19.3,
+   "y": 610
+  },
+  {
+   "type": "image",
+   "src": "seg/pola_04.png",
+   "at": 18.6,
+   "until": 19.3,
+   "x": 330,
+   "y": 1130,
+   "w": 400,
+   "rot": 0
+  },
+  {
+   "type": "text",
+   "text": "c'est parti !",
+   "at": 19.36,
+   "until": 20.35,
+   "y": 470
+  },
+  {
+   "type": "text",
+   "text": "on traverse la",
+   "at": 20.38,
+   "until": 23.15,
+   "y": 400,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "Plaine des Sables",
+   "at": 21.04,
+   "until": 23.15,
+   "y": 500,
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "jusqu'à Foc-Foc",
+   "at": 22.1,
+   "until": 23.15,
+   "y": 620,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "chacun",
+   "at": 27.04,
+   "until": 27.95,
+   "y": 410
+  },
+  {
+   "type": "text",
+   "text": "son rythme",
+   "at": 27.45,
+   "until": 27.95,
+   "y": 530,
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "et tout le monde",
+   "at": 28.06,
+   "until": 29.4,
+   "y": 410,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "s'encourage !",
+   "at": 28.4,
+   "until": 29.4,
+   "y": 520,
+   "color": "lime"
+  },
+  {
+   "type": "heart",
+   "at": 28.8,
+   "until": 29.4,
+   "y": 660,
+   "r": 48
+  },
+  {
+   "type": "tag",
+   "text": "PAUSE",
+   "at": 29.46,
+   "until": 30.65,
+   "y": 430
+  },
+  {
+   "type": "text",
+   "text": "gîte du Volcan",
+   "at": 29.74,
+   "until": 30.65,
+   "y": 540
+  },
+  {
+   "type": "text",
+   "text": "retour au camion",
+   "at": 30.72,
+   "until": 32.2,
+   "y": 410,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "l'apéro !",
+   "at": 31.52,
+   "until": 32.2,
+   "y": 525,
+   "color": "lime"
+  },
+  {
+   "type": "text",
+   "text": "direction",
+   "at": 32.28,
+   "until": 33.8,
+   "y": 410,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "le resto",
+   "at": 32.9,
+   "until": 33.8,
+   "y": 520
+  },
+  {
+   "type": "tag",
+   "text": "MERCI",
+   "at": 33.9,
+   "until": 35.4,
+   "y": 430
+  },
+  {
+   "type": "image",
+   "src": "seg/getec_card.png",
+   "at": 34.2,
+   "until": 35.4,
+   "y": 620,
+   "w": 560,
+   "rot": 3
+  },
+  {
+   "type": "heart",
+   "at": 34.5,
+   "until": 35.4,
+   "y": 850,
+   "r": 46
+  },
+  {
+   "type": "text",
+   "text": "c'était",
+   "at": 35.4,
+   "until": 99,
+   "y": 380,
+   "size": "mid"
+  },
+  {
+   "type": "text",
+   "text": "vraiment",
+   "at": 35.45,
+   "until": 99,
+   "y": 470,
+   "size": "mid"
+  },
+  {
+   "type": "tag",
+   "text": "TOP !",
+   "at": 35.76,
+   "until": 99,
+   "y": 640,
+   "size": 130,
+   "rot": -5,
+   "pad": [
+    50,
+    20
+   ]
+  }
+ ],
+ "voice": "voice_gap.mp3",
+ "voice_offset": 0.3,
+ "music": "music.mp3",
+ "end_card": {
+  "dur": 1.6
+ }
+}
