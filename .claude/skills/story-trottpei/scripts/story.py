@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Trott'Péi story maker: spec.json -> finished vertical video (1080x1920, 30 fps) in the house style.
 
-usage: python3 -I story.py <workdir>/spec.json
+usage: python3 -I story.py <workdir>/spec.json [--base | --finish]
+  --base:   only cut the clips into .base.mp4 (run it on the server, next to the originals)
+  --finish: reuse .base.mp4 and add texts, voice, music and end card (run it in the cloud workspace)
 All paths in the spec are relative to the spec's folder. The house style (fonts, colours, pops, punch zooms,
 white flashes, heart, end card with the logo) lives here; a spec only says WHICH shots and WHICH words WHEN.
 
@@ -9,7 +11,7 @@ spec.json
 {
   "out": "story.mp4",
   "clips": [                                   # in order; each boundary gets a punch zoom + white flash
-    {"src": "px/12.mp4", "from": 0.0, "to": 2.2, "speed": 1.0},
+    {"src": "px/12.mp4", "from": 0.0, "to": 2.2, "speed": 1.0, "x": 0.5},   # src can be an absolute path to the original; x = crop focus 0..1 (drone)
     {"photo": "raw/09.jpg", "dur": 1.7, "x": 0.5}            # photo with a slow push-in; x = horizontal focus 0..1
   ],
   "items": [                                   # times in seconds of the FINAL video; each item shows from "at" to "until"
@@ -73,6 +75,14 @@ def shadow_text(img, text, fnt, cx, y, t, fill=WHITE, rise=60):
 
 def run(*a): subprocess.run(list(a), check=True)
 
+def hdr_filter(src):
+    """Phones film in HDR (HLG/PQ): without tone mapping the colours come out grey."""
+    tr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=color_transfer", "-of", "csv=p=0", str(src)],
+                        capture_output=True, text=True).stdout.strip().strip(",")
+    if tr not in ("arib-std-b67", "smpte2084"): return ""
+    return (f",zscale=tin={tr}:min=bt2020nc:pin=bt2020:t=linear:npl=250,format=gbrpf32le,zscale=p=bt709,"
+            "tonemap=mobius:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,eq=saturation=1.12:contrast=1.04")
+
 def build_base(spec, d):
     parts, cuts, t = [], [], 0.0
     for k, c in enumerate(spec["clips"]):
@@ -92,7 +102,8 @@ def build_base(spec, d):
         else:
             sp = c.get("speed", 1.0)
             run("ffmpeg", "-v", "error", "-y", "-ss", str(c["from"]), "-to", str(c["to"]), "-i", str(d / c["src"]), "-vf",
-                f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setpts=PTS/{sp},fps={FPS}",
+                f"setpts=PTS/{sp},fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
+                f"crop={W}:{H}:(iw-{W})*{c.get('x', 0.5)}:(ih-{H})*{c.get('y', 0.5)}" + hdr_filter(d / c["src"]),
                 "-an", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out))
             dur = (c["to"] - c["from"]) / sp
         parts.append(out); t += dur; cuts.append(t)
@@ -100,9 +111,16 @@ def build_base(spec, d):
     run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(d / ".list.txt"), "-c", "copy", str(d / ".base.mp4"))
     return cuts[:-1]
 
+def clip_cuts(spec):
+    t, cuts = 0.0, []
+    for c in spec["clips"]:
+        t += c["dur"] if "photo" in c else (c["to"] - c["from"]) / c.get("speed", 1.0); cuts.append(t)
+    return cuts[:-1]
+
 def main():
     sp = Path(sys.argv[1]); d = sp.parent; spec = json.loads(sp.read_text())
-    cuts = build_base(spec, d)
+    cuts = clip_cuts(spec) if "--finish" in sys.argv else build_base(spec, d)
+    if "--base" in sys.argv: return print(d / ".base.mp4", "cuts at", [round(c, 2) for c in cuts])
     base_n = int(float(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries", "stream=nb_read_frames", "-of", "csv=p=0", str(d / ".base.mp4")], capture_output=True, text=True).stdout))
     end = spec.get("end_card", {"dur": 1.6}); end_n = int(end.get("dur", 1.6) * FPS) if end else 0
     N = base_n + end_n; CUTF = [int(round(c * FPS)) for c in cuts]
@@ -110,7 +128,7 @@ def main():
     f_tag = font("InterDisplay-Black.otf", 52); f_small = font("Inter-ExtraBold.otf", 44)
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(d / ".base.mp4"), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                            "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", str(d / ".video.mp4")], stdin=subprocess.PIPE)
+                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "11M", "-bufsize", "16M", "-pix_fmt", "yuv420p", str(d / ".video.mp4")], stdin=subprocess.PIPE)
     grad = Image.new("RGBA", (W, 900), (0, 0, 0, 0)); gd = ImageDraw.Draw(grad)
     for y in range(900): gd.line([(0, y), (W, y)], fill=(0, 30, 33, int(160 * (1 - y / 900) ** 1.6)))
     last = None

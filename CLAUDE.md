@@ -18,4 +18,4 @@ Réponds en français, court et simple, en le tutoyant. Il travaille souvent dep
 - Vidéos : skill `story-trottpei` pour la story de 10-20 s d'une balade, skill `souvenir-trottpei` pour le film souvenir de 3-4 min envoyé aux clients (9:16 + 16:9). Donne toujours un lien PlugKit pour ouvrir une vidéo sur son téléphone.
 
 ## Outils connus
-ElevenLabs (voix de Grégory, musique) pour les vidéos ; site WordPress + Amelia (réservations) + Stripe ; Meta Business (Instagram, Facebook) ; LinkedIn (page + compte perso) ; TikTok ; Google Ads ; Google Business ; WhatsApp Business ; Google Photos (médias rangés par albums : Volcan, Entre-Deux, Saint-Pierre, flotte, groupes) ; Canva ; PlugKit (publication et pubs Meta).
+ElevenLabs (voix de Grégory, musique) pour les vidéos ; site WordPress + Amelia (réservations) + Stripe ; Meta Business (Instagram, Facebook) ; LinkedIn (page + compte perso) ; TikTok ; Google Ads ; Google Business ; WhatsApp Business ; Immich sur le serveur d'Alex (photos et vidéos rangées par date avec des étiquettes ; remplace Google Photos) ; Canva ; PlugKit (publication et pubs Meta).

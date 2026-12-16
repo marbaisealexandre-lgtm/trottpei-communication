@@ -29,3 +29,5 @@ Ce fichier passe avant tout le reste. Une ligne par préférence, dans ses mots.
 - Miniatures (couverture des réels et TikTok) : toujours une image de la vidéo où le gros titre est écrit (ex. « Artiste mystère »), jamais une image sans titre.
 - Voix off : ton naturel et complice, dynamique mais jamais le côté téléachat.
 - Les vidéos souvenirs montrent les visages des clients : jamais publiées sur les réseaux sans l'accord du client.
+- Les photos et vidéos des balades viennent d'Immich, sur mon serveur ; je ne veux plus me servir de Google Photos.
+- Vidéos de drone à favoriser dans les stories.
